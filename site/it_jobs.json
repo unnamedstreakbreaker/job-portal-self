@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "scope": "Big IT services + GCCs/product companies · Hyderabad, Visakhapatnam, Remote India · all levels",
  "not_covered": "TCS, Infosys, HCLTech, Cognizant, Capgemini, LTIMindtree, Tech Mahindra and IBM career portals could not be read automatically today, and news only showed their BPO/voice walk-ins (listed in the Govt & Walk-ins tab), not dated tech roles. Search those portals directly for now.",
  "jobs": [
@@ -1202,6 +1202,53 @@
    "apply": "https://jobs.smartrecruiters.com/ServiceNow/744000163146999-software-engineer-go-kubernetes-?oga=true",
    "source": "https://careers.servicenow.com/jobs/744000163146999/software-engineer-go-kubernetes/",
    "note": "Listed as Flexible or Remote."
+  },
+  {
+   "id": "sfdc-mts-se-hyd-1128",
+   "company": "Salesforce",
+   "kind": "GCC / Product",
+   "title": "Member of Technical Staff, Software Engineering",
+   "city": "Hyderabad",
+   "mode": "Not stated",
+   "expMin": 2,
+   "expMax": 6,
+   "skills": [
+    "Apex",
+    "Lightning Web Components",
+    "JavaScript",
+    "SOQL",
+    "Salesforce Flows",
+    "Git",
+    "SFDX",
+    "Python"
+   ],
+   "posted": "2026-11-28",
+   "apply": "https://careers.salesforce.com/",
+   "source": "https://jobfound.org/job/salesforce-is-hiring-for-member-of-technical-staff-software-engineering-hyderabad-india-28-november-2026",
+   "note": "From a job aggregator; listing says 2–4 yrs in header but 4–6 yrs in requirements. Search the title on Salesforce careers."
+  },
+  {
+   "id": "parkplace-ase-hyd-1128",
+   "company": "Park Place Technologies",
+   "kind": "GCC / Product",
+   "title": "Associate Software Engineer",
+   "city": "Hyderabad",
+   "mode": "Not stated",
+   "expMin": 2,
+   "expMax": null,
+   "skills": [
+    "C#.NET",
+    "Web API",
+    "SQL Server",
+    "Entity Framework",
+    "Angular",
+    "Azure",
+    "Git"
+   ],
+   "posted": "2026-11-28",
+   "apply": "https://jobfound.org/job/park-place-technologies-is-hiring-for-associate-software-engineer-hyderabad-tel-india-28-november-2026",
+   "source": "https://jobfound.org/job/park-place-technologies-is-hiring-for-associate-software-engineer-hyderabad-tel-india-28-november-2026",
+   "note": "From a job aggregator — confirm on the company's careers page."
   }
  ]
 }
