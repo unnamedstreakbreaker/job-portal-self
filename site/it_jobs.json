@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "scope": "Big IT services + GCCs/product companies · Hyderabad, Visakhapatnam, Remote India · all levels",
  "not_covered": "TCS, Infosys, HCLTech, Cognizant, Capgemini, LTIMindtree, Tech Mahindra and IBM career portals could not be read automatically today, and news only showed their BPO/voice walk-ins (listed in the Govt & Walk-ins tab), not dated tech roles. Search those portals directly for now.",
  "jobs": [
@@ -1455,6 +1455,373 @@
    "apply": "https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5226851-S1919198_en",
    "source": "https://www.freshersnow.com/accenture-off-campus/",
    "note": "From a job aggregator — confirm on the company's careers page. Date is the aggregator post date; the underlying listing may be older."
+  },
+  {
+   "id": "amzn-sde-your-orders-federation",
+   "company": "Amazon",
+   "kind": "GCC / Product",
+   "title": "Software Development Engineer, Your Orders & Federation Platform",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": 3,
+   "expMax": null,
+   "skills": [
+    "Distributed systems",
+    "System design",
+    "Java"
+   ],
+   "posted": "2026-11-29",
+   "apply": "https://jobfound.org/job/amazon-is-hiring-for-software-development-engineer-your-orders-federation-platform-hyderabad-telangana-india-india-29-november-2026",
+   "source": "https://jobfound.org/job/amazon-is-hiring-for-software-development-engineer-your-orders-federation-platform-hyderabad-telangana-india-india-29-november-2026",
+   "salary": "30-63 LPA (aggregator estimate)",
+   "note": "Site ADCI HYD 13 SEZ; 3+ yrs SDE, 2+ yrs design. Work mode not stated."
+  },
+  {
+   "id": "amzn-sde-time-pay-innovation",
+   "company": "Amazon",
+   "kind": "GCC / Product",
+   "title": "Software Development Engineer, Amazon Time & Pay Innovation",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": 3,
+   "expMax": null,
+   "skills": [
+    "AWS",
+    "Lambda",
+    "DynamoDB",
+    "Kinesis",
+    "ECS"
+   ],
+   "posted": "2026-11-28",
+   "apply": "https://jobfound.org/job/amazon-is-hiring-for-software-development-engineer-amazon-time-pay-innovation-hyderabad-telangana-india-india-28-november-2026",
+   "source": "https://jobfound.org/job/amazon-is-hiring-for-software-development-engineer-amazon-time-pay-innovation-hyderabad-telangana-india-india-28-november-2026",
+   "salary": "30-63 LPA (aggregator estimate)",
+   "note": "Amazon job ID 10427781. Work mode not stated."
+  },
+  {
+   "id": "amzn-sde2-amazon-business-3p",
+   "company": "Amazon",
+   "kind": "GCC / Product",
+   "title": "Software Dev Engineer II, Amazon Business (AB 3P Tech)",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": 2,
+   "expMax": 4,
+   "skills": [
+    "Microservices",
+    "APIs",
+    "Design patterns",
+    "GenAI"
+   ],
+   "posted": "2026-11-26",
+   "apply": "https://jobfound.org/job/amazon-is-hiring-for-software-dev-engineer-ii-amazon-business-hyderabad-telangana-india-india-26-november-2026",
+   "source": "https://jobfound.org/job/amazon-is-hiring-for-software-dev-engineer-ii-amazon-business-hyderabad-telangana-india-india-26-november-2026",
+   "salary": "25-53 LPA (aggregator estimate)",
+   "note": "Amazon job ID 10588111; distinct from the existing 2026-11-04 Amazon Business SDE listing."
+  },
+  {
+   "id": "amzn-sde-intl-seller-services",
+   "company": "Amazon",
+   "kind": "GCC / Product",
+   "title": "Software Development Engineer, Amazon International Seller Services",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": 1,
+   "expMax": 3,
+   "skills": [
+    "Java",
+    "Python",
+    "C++"
+   ],
+   "posted": "2026-11-18",
+   "apply": "https://jobfound.org/job/amazon-is-hiring-for-software-development-engineer-amazon-international-seller-services-hyderabad-telangana-india-india-18-november-2026",
+   "source": "https://jobfound.org/job/amazon-is-hiring-for-software-development-engineer-amazon-international-seller-services-hyderabad-telangana-india-india-18-november-2026",
+   "salary": "",
+   "note": "Amazon job ID 10594150."
+  },
+  {
+   "id": "google-swe-phd-early-career",
+   "company": "Google",
+   "kind": "GCC / Product",
+   "title": "Software Engineer, PhD, Early Career, 2026",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": 0,
+   "expMax": null,
+   "skills": [
+    "Distributed systems",
+    "C++",
+    "Java",
+    "Python",
+    "Go"
+   ],
+   "posted": "2026-11-22",
+   "apply": "https://www.google.com/about/careers/applications/jobs/results/107018346561446598-software-engineer-phd-early-career-2026",
+   "source": "https://jobfound.org/job/google-is-hiring-for-software-engineer-phd-early-career-2026-hyderabad-telangana-india-india-22-november-2026",
+   "salary": "",
+   "note": "PhD in CS/EE required. Locations Hyderabad or Bengaluru."
+  },
+  {
+   "id": "apple-sdet-hyd",
+   "company": "Apple",
+   "kind": "GCC / Product",
+   "title": "Software Development Engineer in Test",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": 1,
+   "expMax": 2,
+   "skills": [
+    "Python",
+    "Java",
+    "Swift",
+    "TypeScript",
+    "Playwright",
+    "CI/CD"
+   ],
+   "posted": "2026-11-29",
+   "apply": "https://jobfound.org/job/apple-is-hiring-for-software-development-engineer-in-test-hyderabad-telangana-india-29-november-2026",
+   "source": "https://jobfound.org/job/apple-is-hiring-for-software-development-engineer-in-test-hyderabad-telangana-india-29-november-2026",
+   "salary": "15-26 LPA (aggregator estimate)",
+   "note": "Work mode not stated."
+  },
+  {
+   "id": "optum-software-engineer-entry",
+   "company": "Optum",
+   "kind": "GCC / Product",
+   "title": "Software Engineer",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": 0,
+   "expMax": null,
+   "skills": [
+    "Software engineering"
+   ],
+   "posted": "2026-11-28",
+   "apply": "https://builtin.com/job/software-engineer/11944390",
+   "source": "https://builtin.com/job/software-engineer/11944390",
+   "salary": "",
+   "note": "Entry level; builtin showed '3 days ago' on 2026-12-01 (may be a repost)."
+  },
+  {
+   "id": "bofa-swe-apprentice-2027",
+   "company": "Bank of America",
+   "kind": "GCC / Product",
+   "title": "Software Engineer Apprentice (Class of 2027)",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": 0,
+   "expMax": 0,
+   "skills": [
+    "Java",
+    "Python",
+    "C++",
+    "C#/.NET"
+   ],
+   "posted": "2026-11-29",
+   "apply": "https://jobfound.org/job/bank-of-america-is-hiring-for-software-engineer-apprentice-mumbai-gurugram-hyderabad-chennai-gandhinagar-india-29-november-2026",
+   "source": "https://jobfound.org/job/bank-of-america-is-hiring-for-software-engineer-apprentice-mumbai-gurugram-hyderabad-chennai-gandhinagar-india-29-november-2026",
+   "salary": "12-16 LPA (aggregator estimate)",
+   "note": "Internship/apprenticeship for final-year students; multi-city incl. Hyderabad."
+  },
+  {
+   "id": "nvidia-asic-verification-hyd",
+   "company": "NVIDIA",
+   "kind": "GCC / Product",
+   "title": "ASIC Verification Engineer",
+   "city": "Hyderabad",
+   "mode": "Hybrid",
+   "expMin": 0,
+   "expMax": 2,
+   "skills": [
+    "SystemVerilog",
+    "UVM",
+    "Verilog",
+    "C++",
+    "Python"
+   ],
+   "posted": "2026-11-30",
+   "apply": "https://jobfound.org/job/nvidia-is-hiring-for-asic-verification-engineer-hyderabad-bengaluru-hybrid-india-30-november-2026",
+   "source": "https://jobfound.org/job/nvidia-is-hiring-for-asic-verification-engineer-hyderabad-bengaluru-hybrid-india-30-november-2026",
+   "salary": "12-16 LPA (aggregator estimate)",
+   "note": "Hardware verification; Hyderabad or Bengaluru."
+  },
+  {
+   "id": "ea-swe-intern-hyd",
+   "company": "Electronic Arts",
+   "kind": "GCC / Product",
+   "title": "Software Engineering / DevOps Intern",
+   "city": "Hyderabad",
+   "mode": "Hybrid",
+   "expMin": 0,
+   "expMax": 0,
+   "skills": [
+    "Go",
+    "Java",
+    "C++",
+    "C#",
+    "Docker",
+    "Kubernetes"
+   ],
+   "posted": "2026-11-29",
+   "apply": "https://jobfound.org/job/electronic-arts-is-hiring-for-software-engineering-intern-hyderabad-telangana-hybrid-india-29-november-2026",
+   "source": "https://jobfound.org/job/electronic-arts-is-hiring-for-software-engineering-intern-hyderabad-telangana-hybrid-india-29-november-2026",
+   "salary": "",
+   "note": "Internship for enrolled students."
+  },
+  {
+   "id": "cognizant-java-fullstack-react",
+   "company": "Cognizant",
+   "kind": "IT Services",
+   "title": "Java Full Stack Developer with React",
+   "city": "Hyderabad",
+   "mode": "Hybrid",
+   "expMin": 7,
+   "expMax": 10,
+   "skills": [
+    "Java",
+    "React",
+    "Spring Boot",
+    "Kafka",
+    "SQL"
+   ],
+   "posted": "2026-11-24",
+   "apply": "https://jobfound.org/job/cognizant-is-hiring-for-java-full-stack-developer-with-react-hyderabad-telangana-india-india-24-november-2026",
+   "source": "https://jobfound.org/job/cognizant-is-hiring-for-java-full-stack-developer-with-react-hyderabad-telangana-india-india-24-november-2026",
+   "salary": "12-22 LPA (aggregator estimate)",
+   "note": ""
+  },
+  {
+   "id": "hcltech-frontend-angular",
+   "company": "HCLTech",
+   "kind": "IT Services",
+   "title": "Frontend Developer (Angular)",
+   "city": "Hyderabad",
+   "mode": "Hybrid",
+   "expMin": 3,
+   "expMax": 7,
+   "skills": [
+    "JavaScript",
+    "Angular",
+    "HTML",
+    "CSS"
+   ],
+   "posted": "2026-11-15",
+   "apply": "https://jobfound.org/job/hcltech-is-hiring-for-frontend-developer-hyderabad-telangana-hybrid-india-15-november-2026",
+   "source": "https://jobfound.org/job/hcltech-is-hiring-for-frontend-developer-hyderabad-telangana-hybrid-india-15-november-2026",
+   "salary": "10-15 LPA (aggregator estimate)",
+   "note": "Posted one day before the preferred window."
+  },
+  {
+   "id": "persistent-java-developer-gcp",
+   "company": "Persistent Systems",
+   "kind": "IT Services",
+   "title": "Java Developer (Spring Boot, Kafka, GCP)",
+   "city": "Hyderabad",
+   "mode": "Hybrid",
+   "expMin": 6,
+   "expMax": 8,
+   "skills": [
+    "Java",
+    "Spring Boot",
+    "Kafka",
+    "PostgreSQL",
+    "GCP",
+    "Docker"
+   ],
+   "posted": "2026-11-28",
+   "apply": "https://jobfound.org/job/persistent-systems-is-hiring-for-java-developer-hyderabad-hybrid-india-28-november-2026",
+   "source": "https://jobfound.org/job/persistent-systems-is-hiring-for-java-developer-hyderabad-hybrid-india-28-november-2026",
+   "salary": "14-20 LPA (aggregator estimate)",
+   "note": ""
+  },
+  {
+   "id": "cdk-assoc-software-engineer",
+   "company": "CDK Global",
+   "kind": "GCC / Product",
+   "title": "Associate Software Engineer (Java, Spring Boot, Kafka)",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": 0,
+   "expMax": 3,
+   "skills": [
+    "Java",
+    "Spring Boot",
+    "REST",
+    "SQL",
+    "Kafka"
+   ],
+   "posted": "2026-11-30",
+   "apply": "https://builtin.com/job/assoc-software-engineer/12377225",
+   "source": "https://builtin.com/job/assoc-software-engineer/12377225",
+   "salary": "",
+   "note": "builtin showed 'Yesterday' on 2026-12-01."
+  },
+  {
+   "id": "truveta-swe-backend-services",
+   "company": "Truveta",
+   "kind": "GCC / Product",
+   "title": "Software Engineer – Backend Services",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": 2,
+   "expMax": null,
+   "skills": [
+    "C#",
+    ".NET Core",
+    "Azure",
+    "Microservices",
+    "SQL",
+    "Docker"
+   ],
+   "posted": "2026-11-30",
+   "apply": "https://jobfound.org/job/truveta-is-hiring-for-software-engineer-backend-services-hyderabad-india-30-november-2026",
+   "source": "https://jobfound.org/job/truveta-is-hiring-for-software-engineer-backend-services-hyderabad-india-30-november-2026",
+   "salary": "18-24 LPA (aggregator estimate)",
+   "note": "Work mode not stated."
+  },
+  {
+   "id": "abc-fitness-sd2-frontend",
+   "company": "ABC Fitness",
+   "kind": "GCC / Product",
+   "title": "Software Developer II (Front-End)",
+   "city": "Hyderabad",
+   "mode": "Hybrid",
+   "expMin": 2,
+   "expMax": null,
+   "skills": [
+    "React",
+    "TypeScript",
+    "JavaScript",
+    "AWS",
+    "MongoDB"
+   ],
+   "posted": "2026-11-29",
+   "apply": "https://jobfound.org/job/abc-fitness-is-hiring-for-software-developer-ii-front-end-hyderabad-hybrid-india-29-november-2026",
+   "source": "https://jobfound.org/job/abc-fitness-is-hiring-for-software-developer-ii-front-end-hyderabad-hybrid-india-29-november-2026",
+   "salary": "18-24 LPA (aggregator estimate)",
+   "note": "Office 2-3 days a week."
+  },
+  {
+   "id": "qualminds-swe-csharp-net",
+   "company": "QualMinds",
+   "kind": "IT Services",
+   "title": "Software Engineer – C#.NET",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": 2,
+   "expMax": 4,
+   "skills": [
+    "C#",
+    ".NET",
+    "ASP.NET MVC",
+    "SQL",
+    "Angular"
+   ],
+   "posted": "2026-11-20",
+   "apply": "https://builtinhyderabad.in/job/software-engineer-c-net/12367081",
+   "source": "https://builtinhyderabad.in/job/software-engineer-c-net/12367081",
+   "salary": "",
+   "note": "HITEC City office; builtin showed '11 days ago' on 2026-12-01."
   }
  ]
 }
