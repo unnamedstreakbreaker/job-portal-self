@@ -1996,6 +1996,29 @@
    "source": "https://jobfound.org/job/qualcomm-is-hiring-for-engineer-modem-development-hyderabad-telangana-india-1-december-2026",
    "salary": "",
    "note": "Job-board listing (jobfound.org); verify on Qualcomm careers before applying."
+  },
+  {
+   "id": "algoleap-java-fullstack-junior-hyd",
+   "company": "algoleap",
+   "kind": "IT services / Product",
+   "title": "Java Full Stack Engineer – Junior",
+   "city": "Hyderabad",
+   "mode": "Not stated",
+   "expMin": 2,
+   "expMax": 3,
+   "skills": [
+    "Java 17+",
+    "Spring Boot",
+    "React",
+    "Python",
+    "Microservices",
+    "AWS/Azure",
+    "Kafka",
+    "Docker"
+   ],
+   "posted": "2026-12-01",
+   "apply": "https://jobfound.org/job/algoleap-is-hiring-for-java-full-stack-engineer-junior-hyderabad-telangana-india-india-1-december-2026",
+   "source": "https://jobfound.org/job/algoleap-is-hiring-for-java-full-stack-engineer-junior-hyderabad-telangana-india-india-1-december-2026"
   }
  ]
 }
