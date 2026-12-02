@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "scope": "Big IT services + GCCs/product companies · Hyderabad, Visakhapatnam, Remote India · all levels",
  "not_covered": "TCS, Infosys, HCLTech, Cognizant, Capgemini, LTIMindtree, Tech Mahindra and IBM career portals could not be read automatically today, and news only showed their BPO/voice walk-ins (listed in the Govt & Walk-ins tab), not dated tech roles. Search those portals directly for now.",
  "jobs": [
@@ -1822,6 +1822,180 @@
    "source": "https://builtinhyderabad.in/job/software-engineer-c-net/12367081",
    "salary": "",
    "note": "HITEC City office; builtin showed '11 days ago' on 2026-12-01."
+  },
+  {
+   "id": "amzn-sr-sde-freight",
+   "company": "Amazon",
+   "kind": "GCC / Product",
+   "title": "Sr. Software Dev Engineer, Amazon Freight",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Software Development",
+    "Distributed Systems"
+   ],
+   "posted": "2026-11-27",
+   "apply": "https://www.levels.fyi/jobs?jobId=069qa8tukoryj",
+   "source": "https://www.levels.fyi/jobs?jobId=069qa8tukoryj",
+   "salary": "",
+   "note": "Seen on levels.fyi job board on 2026-12-02; experience not stated – check the listing."
+  },
+  {
+   "id": "cgi-fde2-hyd",
+   "company": "CGI",
+   "kind": "IT Services",
+   "title": "Forward Deployed Engineer (FDE) 2",
+   "city": "Hyderabad",
+   "mode": "Hybrid",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Software Engineering",
+    "Client Delivery"
+   ],
+   "posted": "2026-11-30",
+   "apply": "https://www.levels.fyi/jobs?jobId=03zvls28tl434",
+   "source": "https://www.levels.fyi/jobs?jobId=03zvls28tl434",
+   "salary": "",
+   "note": "Seen on levels.fyi job board on 2026-12-02; experience not stated – check the listing."
+  },
+  {
+   "id": "htc-aws-devops-hyd",
+   "company": "HTC Global Services",
+   "kind": "IT Services",
+   "title": "AWS DevOps Engineer",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "AWS",
+    "DevOps",
+    "CI/CD"
+   ],
+   "posted": "2026-11-30",
+   "apply": "https://www.levels.fyi/jobs?jobId=0bfq1upd3vxd1",
+   "source": "https://www.levels.fyi/jobs?jobId=0bfq1upd3vxd1",
+   "salary": "",
+   "note": "Seen on levels.fyi job board on 2026-12-02; experience not stated – check the listing."
+  },
+  {
+   "id": "msd-spclst-swe-hyd",
+   "company": "MSD",
+   "kind": "GCC / Product",
+   "title": "Specialist, Software Engineering",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Software Engineering"
+   ],
+   "posted": "2026-11-30",
+   "apply": "https://www.levels.fyi/jobs?jobId=0icipqznveo1t",
+   "source": "https://www.levels.fyi/jobs?jobId=0icipqznveo1t",
+   "salary": "",
+   "note": "Seen on levels.fyi job board on 2026-12-02; experience not stated – check the listing."
+  },
+  {
+   "id": "bms-se2-vault-crm-ai",
+   "company": "Bristol Myers Squibb",
+   "kind": "GCC / Product",
+   "title": "Software Engineer II – Vault CRM Administrator & AI Engineering",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Veeva Vault CRM",
+    "AI Engineering"
+   ],
+   "posted": "2026-11-30",
+   "apply": "https://www.levels.fyi/jobs?jobId=0npyd6s15frt5",
+   "source": "https://www.levels.fyi/jobs?jobId=0npyd6s15frt5",
+   "salary": "",
+   "note": "Seen on levels.fyi job board on 2026-12-02; experience not stated – check the listing."
+  },
+  {
+   "id": "blueyonder-staff-k8s-go",
+   "company": "Blue Yonder",
+   "kind": "GCC / Product",
+   "title": "Staff Software Engineer – Kubernetes & Golang",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Kubernetes",
+    "Go"
+   ],
+   "posted": "2026-11-30",
+   "apply": "https://www.levels.fyi/jobs?jobId=0vziifjcvmajl",
+   "source": "https://www.levels.fyi/jobs?jobId=0vziifjcvmajl",
+   "salary": "",
+   "note": "Seen on levels.fyi job board on 2026-12-02; experience not stated – check the listing."
+  },
+  {
+   "id": "vanguard-app-eng-1",
+   "company": "Vanguard",
+   "kind": "GCC / Product",
+   "title": "Application Engineer I",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Application Development"
+   ],
+   "posted": "2026-11-30",
+   "apply": "https://www.levels.fyi/jobs?jobId=30p9i5fzw2web",
+   "source": "https://www.levels.fyi/jobs?jobId=30p9i5fzw2web",
+   "salary": "",
+   "note": "Seen on levels.fyi job board on 2026-12-02; experience not stated – check the listing."
+  },
+  {
+   "id": "vanguard-app-eng-3",
+   "company": "Vanguard",
+   "kind": "GCC / Product",
+   "title": "Application Engineer III",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Application Development"
+   ],
+   "posted": "2026-11-30",
+   "apply": "https://www.levels.fyi/jobs?jobId=16388a314u0er",
+   "source": "https://www.levels.fyi/jobs?jobId=16388a314u0er",
+   "salary": "",
+   "note": "Seen on levels.fyi job board on 2026-12-02; experience not stated – check the listing."
+  },
+  {
+   "id": "qcom-modem-dev-hyd-dec1",
+   "company": "Qualcomm",
+   "kind": "GCC / Product",
+   "title": "Engineer – Modem Development",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": 1,
+   "expMax": 2,
+   "skills": [
+    "C",
+    "Python",
+    "C#",
+    "Embedded Systems",
+    "RTOS",
+    "SoC",
+    "Debugging"
+   ],
+   "posted": "2026-12-01",
+   "apply": "https://jobfound.org/job/qualcomm-is-hiring-for-engineer-modem-development-hyderabad-telangana-india-1-december-2026",
+   "source": "https://jobfound.org/job/qualcomm-is-hiring-for-engineer-modem-development-hyderabad-telangana-india-1-december-2026",
+   "salary": "",
+   "note": "Job-board listing (jobfound.org); verify on Qualcomm careers before applying."
   }
  ]
 }
