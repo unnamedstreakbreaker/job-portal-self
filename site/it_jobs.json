@@ -2293,6 +2293,56 @@
    "apply": "",
    "source": "https://jobfound.org/job/quest-global-is-hiring-for-software-developer-hyderabad-telangana-india-2-december-2026",
    "note": "Aggregator listing: tag says 2–4 yrs but qualifications ask 4+ yrs in safety-critical software. Apply via Quest Global careers."
+  },
+  {
+   "id": "spg-332982-sr-sw-dev",
+   "company": "S&P Global",
+   "kind": "GCC / Product",
+   "title": "Senior Software Developer (Oracle Cloud / AWS AgentCore)",
+   "city": "Hyderabad",
+   "mode": "Not stated",
+   "expMin": 4,
+   "expMax": null,
+   "skills": [
+    "Oracle Fusion ERP",
+    "Oracle Integration Cloud",
+    "BI Publisher",
+    "OTBI",
+    "AWS Lambda",
+    "Step Functions",
+    "DynamoDB",
+    "Cognito",
+    "LangChain",
+    "LangGraph",
+    "RAG"
+   ],
+   "posted": "2026-12-01",
+   "apply": "https://careers.spglobal.com/jobs/332982?lang=en-us",
+   "source": "https://jobalertshub.com/sp-global-hyderabad-senior-software-developer-posts-apply-now/"
+  },
+  {
+   "id": "genpact-jr10035105-sr-data-eng",
+   "company": "Genpact",
+   "kind": "IT Services",
+   "title": "Senior Data Engineer (JR10035105)",
+   "city": "Hyderabad",
+   "mode": "Not stated",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Apache Kafka",
+    "Apache Spark",
+    "Databricks",
+    "Snowflake",
+    "Python",
+    "Docker",
+    "Kubernetes",
+    "ETL",
+    "Data Warehousing"
+   ],
+   "posted": "2026-11-14",
+   "apply": "https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Sr-Data-Engineer-4B_JR10035105?q=india",
+   "source": "https://jobalertshub.com/genpact-hyderabad-senior-data-engineer-posts/"
   }
  ]
 }
