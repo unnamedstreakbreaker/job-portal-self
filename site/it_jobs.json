@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "scope": "Big IT services + GCCs/product companies · Hyderabad, Visakhapatnam, Remote India · all levels",
  "not_covered": "TCS, Infosys, HCLTech, Cognizant, Capgemini, LTIMindtree, Tech Mahindra and IBM career portals could not be read automatically today, and news only showed their BPO/voice walk-ins (listed in the Govt & Walk-ins tab), not dated tech roles. Search those portals directly for now.",
  "jobs": [
@@ -2019,6 +2019,257 @@
    "posted": "2026-12-01",
    "apply": "https://jobfound.org/job/algoleap-is-hiring-for-java-full-stack-engineer-junior-hyderabad-telangana-india-india-1-december-2026",
    "source": "https://jobfound.org/job/algoleap-is-hiring-for-java-full-stack-engineer-junior-hyderabad-telangana-india-india-1-december-2026"
+  },
+  {
+   "id": "experian-sse-dotnet-react",
+   "company": "Experian",
+   "kind": "GCC / Product",
+   "title": "Senior Software Engineer (.NET Core, React)",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    ".NET Core",
+    "C#",
+    "React",
+    "TypeScript",
+    "SQL Server",
+    "AWS"
+   ],
+   "posted": "2026-12-01",
+   "apply": "https://builtin.com/job/senior-software-engineer/12619271",
+   "source": "https://builtin.com/job/senior-software-engineer/12619271",
+   "note": "Senior level."
+  },
+  {
+   "id": "ms-sse-windows-azure-dec",
+   "company": "Microsoft",
+   "kind": "GCC / Product",
+   "title": "Senior Software Engineer (C#/C++, Azure, Windows internals)",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "C#",
+    "C++",
+    "Azure",
+    "Python",
+    "Windows Internals",
+    "WinDbg",
+    "Kusto"
+   ],
+   "posted": "2026-11-30",
+   "apply": "https://builtin.com/job/senior-software-engineer/12604979",
+   "source": "https://builtin.com/job/senior-software-engineer/12604979",
+   "note": "Senior level."
+  },
+  {
+   "id": "ms-principal-se-genai",
+   "company": "Microsoft",
+   "kind": "GCC / Product",
+   "title": "Principal Software Engineer (cloud, Generative AI)",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "C#",
+    "Java",
+    "Go",
+    "Python",
+    "Kubernetes",
+    "Azure",
+    "React",
+    "Generative AI"
+   ],
+   "posted": "2026-11-30",
+   "apply": "https://builtin.com/job/principal-software-engineer/12604980",
+   "source": "https://builtin.com/job/principal-software-engineer/12604980",
+   "note": "Expert/leader level."
+  },
+  {
+   "id": "solera-principal-se",
+   "company": "Solera Holdings",
+   "kind": "GCC / Product",
+   "title": "Principal Software Engineer (.NET, Angular, cloud)",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    ".NET",
+    "C#",
+    "Angular",
+    "AWS",
+    "Azure",
+    "Microservices",
+    "SQL Server"
+   ],
+   "posted": "2026-11-30",
+   "apply": "https://builtin.com/job/principal-software-engineer/12600052",
+   "source": "https://builtin.com/job/principal-software-engineer/12600052",
+   "note": "Expert/leader level."
+  },
+  {
+   "id": "softmason-qa-junior",
+   "company": "Softmason Technologies",
+   "kind": "IT Services",
+   "title": "QA Engineer / Software Tester",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": 0,
+   "expMax": 2,
+   "skills": [
+    "Selenium",
+    "JIRA",
+    "Postman",
+    "SQL",
+    "TestNG"
+   ],
+   "posted": "2026-12-01",
+   "apply": "https://builtin.com/job/qa-engineer-software-tester/12628641",
+   "source": "https://builtin.com/job/qa-engineer-software-tester/12628641",
+   "note": "Junior level; smaller firm – verify the company before sharing documents."
+  },
+  {
+   "id": "softmason-junior-dev",
+   "company": "Softmason Technologies",
+   "kind": "IT Services",
+   "title": "Junior Software Developer",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": 0,
+   "expMax": 2,
+   "skills": [
+    "Java",
+    "Python",
+    "JavaScript",
+    "React",
+    "Node.js",
+    "Spring Boot",
+    "SQL",
+    "AWS"
+   ],
+   "posted": "2026-12-01",
+   "apply": "https://builtin.com/job/junior-software-developer/12628648",
+   "source": "https://builtin.com/job/junior-software-developer/12628648",
+   "note": "Junior level; smaller firm – verify the company before sharing documents."
+  },
+  {
+   "id": "acn-cse-pyspark-dec",
+   "company": "Accenture",
+   "kind": "IT Services",
+   "title": "Custom Software Engineer – PySpark",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "PySpark",
+    "Big Data"
+   ],
+   "posted": "2026-12-03",
+   "apply": "https://builtin.com/job/custom-software-engineer/11178172",
+   "source": "https://builtin.com/job/custom-software-engineer/11178172",
+   "note": "Mid level."
+  },
+  {
+   "id": "acn-cse-snowflake-dec",
+   "company": "Accenture",
+   "kind": "IT Services",
+   "title": "Custom Software Engineer – Snowflake",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Snowflake",
+    "SQL",
+    "Data Warehouse"
+   ],
+   "posted": "2026-12-03",
+   "apply": "https://builtin.com/job/custom-software-engineer/11178137",
+   "source": "https://builtin.com/job/custom-software-engineer/11178137",
+   "note": "Mid level; several similar Snowflake openings."
+  },
+  {
+   "id": "acn-cse-informatica-mdm-dec",
+   "company": "Accenture",
+   "kind": "IT Services",
+   "title": "Custom Software Engineer – Informatica MDM",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Informatica MDM"
+   ],
+   "posted": "2026-12-03",
+   "apply": "https://builtin.com/job/custom-software-engineer/11178215",
+   "source": "https://builtin.com/job/custom-software-engineer/11178215",
+   "note": "Mid level; several similar openings."
+  },
+  {
+   "id": "acn-cse-api-dec",
+   "company": "Accenture",
+   "kind": "IT Services",
+   "title": "Custom Software Engineer – API Design & Management",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "API Design",
+    "API Management",
+    "Postman",
+    "REST",
+    "Swagger"
+   ],
+   "posted": "2026-12-03",
+   "apply": "https://builtin.com/job/custom-software-engineer/11178148",
+   "source": "https://builtin.com/job/custom-software-engineer/11178148",
+   "note": "Mid level."
+  },
+  {
+   "id": "acn-cse-java-springboot-dec",
+   "company": "Accenture",
+   "kind": "IT Services",
+   "title": "Custom Software Engineer – Java, Spring Boot, Microservices",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Java",
+    "Spring Boot",
+    "Microservices",
+    "REST APIs",
+    "CI"
+   ],
+   "posted": "2026-12-03",
+   "apply": "https://builtin.com/job/custom-software-engineer/11177047",
+   "source": "https://builtin.com/job/custom-software-engineer/11177047",
+   "note": "Senior level."
+  },
+  {
+   "id": "acn-cse-sap-abap-cloud-dec",
+   "company": "Accenture",
+   "kind": "IT Services",
+   "title": "Custom Software Engineer – SAP ABAP Cloud / HANA",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "SAP ABAP Cloud",
+    "ABAP for HANA"
+   ],
+   "posted": "2026-12-03",
+   "apply": "https://builtin.com/job/custom-software-engineer/11177054",
+   "source": "https://builtin.com/job/custom-software-engineer/11177054",
+   "note": "Senior level."
   }
  ]
 }
