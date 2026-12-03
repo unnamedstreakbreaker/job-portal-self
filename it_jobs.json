@@ -2270,6 +2270,29 @@
    "apply": "https://builtin.com/job/custom-software-engineer/11177054",
    "source": "https://builtin.com/job/custom-software-engineer/11177054",
    "note": "Senior level."
+  },
+  {
+   "id": "questglobal-sw-dev-avionics-hyd-dec02",
+   "company": "Quest Global",
+   "kind": "IT Services",
+   "title": "Software Developer (safety-critical avionics, C/C++)",
+   "city": "Hyderabad",
+   "mode": "Not stated",
+   "expMin": 2,
+   "expMax": null,
+   "skills": [
+    "C",
+    "C++",
+    "Python",
+    "DO-178B/C",
+    "Embedded",
+    "ARINC 429",
+    "MATLAB/Simulink"
+   ],
+   "posted": "2026-12-02",
+   "apply": "",
+   "source": "https://jobfound.org/job/quest-global-is-hiring-for-software-developer-hyderabad-telangana-india-2-december-2026",
+   "note": "Aggregator listing: tag says 2–4 yrs but qualifications ask 4+ yrs in safety-critical software. Apply via Quest Global careers."
   }
  ]
 }
