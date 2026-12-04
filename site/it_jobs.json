@@ -4,6 +4,28 @@
  "not_covered": "TCS, Infosys, HCLTech, Cognizant, Capgemini, LTIMindtree, Tech Mahindra and IBM career portals could not be read automatically today, and news only showed their BPO/voice walk-ins (listed in the Govt & Walk-ins tab), not dated tech roles. Search those portals directly for now.",
  "jobs": [
   {
+   "id": "infosysbpm-tpe-hyd-dec26",
+   "company": "Infosys BPM",
+   "kind": "IT Services",
+   "title": "Technical Process Executive (IT service desk, 24x7)",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": 0,
+   "expMax": 1,
+   "skills": [
+    "Service Desk",
+    "ServiceNow",
+    "Active Directory",
+    "O365",
+    "VPN",
+    "Networking basics"
+   ],
+   "posted": "2026-12-02",
+   "apply": "https://www.naukri.com/job-listings-technical-process-executive-infosys-bpm-limited-hyderabad-0-to-1-years-261126911338",
+   "source": "https://www.jobscoupe.com/infosys-bpm-recruitment-2026-technical-process-executive/",
+   "note": "Any graduate; US shifts, 100% work from office. Listed via a job blog/Naukri — confirm on Infosys BPM careers before applying."
+  },
+  {
    "id": "ms-cap-backend-cloud",
    "company": "Microsoft",
    "kind": "GCC / Product",
