@@ -2413,6 +2413,118 @@
    "posted": "2026-11-14",
    "apply": "https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Sr-Data-Engineer-4B_JR10035105?q=india",
    "source": "https://jobalertshub.com/genpact-hyderabad-senior-data-engineer-posts/"
+  },
+  {
+   "id": "accenture-cse-workday-absence-hyd-dec02",
+   "company": "Accenture",
+   "kind": "IT Services",
+   "title": "Custom Software Engineer – Workday US Absence Management",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": 12,
+   "expMax": null,
+   "skills": [
+    "Workday Absence Management",
+    "Workday Integrations",
+    "SDLC",
+    "Cloud application development"
+   ],
+   "posted": "2026-12-02",
+   "apply": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Hyderabad/Application-Developer_ATCI-4822294-S1846758-1",
+   "source": "https://www.dreamworkhq.com/job/d8e7d960-b7d3-47af-b270-f7cd3c1af766",
+   "note": "Req ATCI-4822294-S1846758-1. Needs 5+ yrs Workday US Absence & Workday certification. Posted date approximate ('3 days ago')."
+  },
+  {
+   "id": "commvault-se-python-hyd-dec02",
+   "company": "Commvault",
+   "kind": "GCC / Product",
+   "title": "Software Engineer (Python – test automation)",
+   "city": "Hyderabad",
+   "mode": "Not stated",
+   "expMin": 0,
+   "expMax": 2,
+   "skills": [
+    "Python",
+    "Selenium",
+    "Ansible",
+    "Terraform",
+    "API Testing",
+    "Git"
+   ],
+   "posted": "2026-12-02",
+   "apply": "https://www.commvault.com/careers",
+   "source": "https://jobfound.org/job/commvault-is-hiring-for-software-engineer-python-bangalore-hyderabad-pune-india-2-december-2026",
+   "salary": "₹12–16 LPA (as listed)",
+   "note": "Third-party listing tagged 'Fresher' (Bengaluru/Hyderabad/Pune) — find the official posting on Commvault Careers before applying."
+  },
+  {
+   "id": "siliconlabs-eng1-infra-sw-hyd-dec01",
+   "company": "Silicon Labs",
+   "kind": "GCC / Product",
+   "title": "Engineer I – Infrastructure Software",
+   "city": "Hyderabad",
+   "mode": "Not stated",
+   "expMin": 2,
+   "expMax": null,
+   "skills": [
+    "Node.js",
+    "REST API",
+    "Python",
+    "Java",
+    "React",
+    "Test Automation"
+   ],
+   "posted": "2026-12-01",
+   "apply": "https://www.silabs.com/about-us/careers",
+   "source": "https://jobfound.org/job/silicon-labs-is-hiring-for-engineer-i-infrastructure-software-hyderabad-telangana-india-india-1-december-2026",
+   "note": "Third-party listing — confirm on Silicon Labs Careers before applying."
+  },
+  {
+   "id": "opentext-swdev-hyd-dec01",
+   "company": "OpenText",
+   "kind": "GCC / Product",
+   "title": "Software Developer (Java/Angular, cloud)",
+   "city": "Hyderabad",
+   "mode": "Not stated",
+   "expMin": 2,
+   "expMax": 5,
+   "skills": [
+    "Java",
+    "J2EE",
+    "Angular",
+    "TypeScript",
+    "REST API",
+    "AWS",
+    "Azure",
+    "CI/CD"
+   ],
+   "posted": "2026-12-01",
+   "apply": "https://careers.opentext.com",
+   "source": "https://jobfound.org/job/opentext-is-hiring-for-software-developer-hyderabad-telangana-india-india-1-december-2026",
+   "note": "Third-party listing — confirm on OpenText Careers before applying."
+  },
+  {
+   "id": "akamai-se-linode-remote-dec02",
+   "company": "Akamai Technologies",
+   "kind": "GCC / Product",
+   "title": "Software Engineer (Cloud Platform & Linode APIs)",
+   "city": "Remote India",
+   "mode": "Remote",
+   "expMin": 0,
+   "expMax": 2,
+   "skills": [
+    "Python",
+    "FastAPI/Flask/Django",
+    "PostgreSQL",
+    "SQLAlchemy",
+    "Docker",
+    "Linux",
+    "CI/CD"
+   ],
+   "posted": "2026-12-02",
+   "apply": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4658",
+   "source": "https://www.togethired.in/2026/12/akamai-hiring-2026-software-engineer-remote-freshers.html",
+   "note": "Found via a job blog; apply link points to Akamai's Oracle careers site (job 4658). 2023–2026 batches."
   }
  ]
 }
