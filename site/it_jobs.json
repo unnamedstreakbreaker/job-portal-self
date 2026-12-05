@@ -1,8 +1,56 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "scope": "Big IT services + GCCs/product companies · Hyderabad, Visakhapatnam, Remote India · all levels",
  "not_covered": "TCS, Infosys, HCLTech, Cognizant, Capgemini, LTIMindtree, Tech Mahindra and IBM career portals could not be read automatically today, and news only showed their BPO/voice walk-ins (listed in the Govt & Walk-ins tab), not dated tech roles. Search those portals directly for now.",
  "jobs": [
+  {
+   "id": "ms-se-security-genai-hyd-dec04",
+   "company": "Microsoft",
+   "kind": "GCC / Product",
+   "title": "Software Engineer (Microsoft Security – GenAI API & inference infra)",
+   "city": "Hyderabad",
+   "mode": "Hybrid",
+   "expMin": 2,
+   "expMax": 4,
+   "skills": [
+    "Python",
+    "C#",
+    "Azure",
+    "Generative AI",
+    "LLMs",
+    "System Design",
+    "GPU Optimization"
+   ],
+   "posted": "2026-12-04",
+   "apply": "https://careers.microsoft.com/v2/global/en/locations/hyderabad.html",
+   "source": "https://jobfound.org/job/microsoft-is-hiring-for-software-engineer-hyderabad-telangana-hybrid-india-4-december-2026",
+   "note": "Found via a third-party listing (no job ID given) — search Microsoft Careers for the official posting before applying. 3 days/week in office."
+  },
+  {
+   "id": "snow-staff-se-ai-jbr0002024",
+   "company": "ServiceNow",
+   "kind": "GCC / Product",
+   "title": "Staff Software Engineer (agentic AI, RAG, LLM solutions)",
+   "city": "Hyderabad",
+   "mode": "Flexible",
+   "expMin": 8,
+   "expMax": 10,
+   "skills": [
+    "Prompt engineering",
+    "Agentic workflows",
+    "RAG",
+    "REST/GraphQL",
+    "Microservices",
+    "SQL/NoSQL",
+    "Vector stores",
+    "CI/CD",
+    "GCP/AWS"
+   ],
+   "posted": "2026-12-01",
+   "apply": "https://servicenow.avature.net/careersmarketplace/ApplicationMethods?jobId=7216",
+   "source": "https://careers.servicenow.com/jobs/jbr0002024/staff-software-engineer/",
+   "note": "Needs 8–10 yrs dev + 2 yrs prompt/agent scripting."
+  },
   {
    "id": "infosysbpm-tpe-hyd-dec26",
    "company": "Infosys BPM",
