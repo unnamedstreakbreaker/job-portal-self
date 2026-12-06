@@ -1,8 +1,73 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "scope": "Big IT services + GCCs/product companies · Hyderabad, Visakhapatnam, Remote India · all levels",
  "not_covered": "TCS, Infosys, HCLTech, Cognizant, Capgemini, LTIMindtree, Tech Mahindra and IBM career portals could not be read automatically today, and news only showed their BPO/voice walk-ins (listed in the Govt & Walk-ins tab), not dated tech roles. Search those portals directly for now.",
  "jobs": [
+  {
+   "id": "vertex-se-hyd-jr102894",
+   "company": "Vertex Inc.",
+   "kind": "GCC / Product",
+   "title": "Software Engineer (Java / Spring / React) – JR102894",
+   "city": "Hyderabad",
+   "mode": "Not stated",
+   "expMin": 2,
+   "expMax": 5,
+   "skills": [
+    "Java",
+    "Spring",
+    "REST",
+    "React",
+    "JavaScript",
+    "AWS",
+    "Docker",
+    "Kafka"
+   ],
+   "posted": "2026-12-05",
+   "apply": "https://jobfound.org/job/vertex-inc-is-hiring-for-software-engineer-hyderabad-india-5-december-2026",
+   "source": "https://jobfound.org/job/vertex-inc-is-hiring-for-software-engineer-hyderabad-india-5-december-2026",
+   "salary": "₹8.8–11.5 LPA (per listing)",
+   "note": "Third-party listing; search Vertex careers for JR102894. Listing gives 2–4 and 2–5 years in different places."
+  },
+  {
+   "id": "infor-se-fresher-hyd-dec05",
+   "company": "Infor",
+   "kind": "GCC / Product",
+   "title": "Software Engineer (entry level)",
+   "city": "Hyderabad",
+   "mode": "Not stated",
+   "expMin": 0,
+   "expMax": 1,
+   "skills": [
+    "Software Engineering"
+   ],
+   "posted": "2026-12-05",
+   "apply": "https://jobfound.org/job/infor-is-hiring-for-software-engineer-hyderabad-india-5-december-2026",
+   "source": "https://jobfound.org/job/infor-is-hiring-for-software-engineer-hyderabad-india-5-december-2026",
+   "salary": "12–16 LPA (per listing)",
+   "note": "Third-party listing, skills not listed — find the official posting on Infor careers before applying."
+  },
+  {
+   "id": "upcar-se-hyd-dec05",
+   "company": "Upcar.ai",
+   "kind": "GCC / Product",
+   "title": "Software Engineer (Next.js / React / Node.js)",
+   "city": "Hyderabad",
+   "mode": "Not stated",
+   "expMin": 2,
+   "expMax": null,
+   "skills": [
+    "Next.js",
+    "React",
+    "Node.js",
+    "MongoDB",
+    "AWS"
+   ],
+   "posted": "2026-12-05",
+   "apply": "https://jobfound.org/job/upcar-ai-is-hiring-for-software-engineer-hyderabad-telangana-india-5-december-2026",
+   "source": "https://jobfound.org/job/upcar-ai-is-hiring-for-software-engineer-hyderabad-telangana-india-5-december-2026",
+   "salary": "Competitive (not stated)",
+   "note": "Found via a third-party listing; no official apply link shown — search the company site before applying."
+  },
   {
    "id": "ms-se-security-genai-hyd-dec04",
    "company": "Microsoft",
