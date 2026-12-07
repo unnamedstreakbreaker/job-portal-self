@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "scope": "Big IT services + GCCs/product companies · Hyderabad, Visakhapatnam, Remote India · all levels",
  "not_covered": "TCS, Infosys, HCLTech, Cognizant, Capgemini, LTIMindtree, Tech Mahindra and IBM career portals could not be read automatically today, and news only showed their BPO/voice walk-ins (listed in the Govt & Walk-ins tab), not dated tech roles. Search those portals directly for now.",
  "jobs": [
@@ -2898,6 +2898,242 @@
    "source": "https://builtin.com/job/senior-software-engineer/12525883",
    "salary": "Not stated",
    "note": "Found on Built In; seniority shown but years not stated. Confirm on Optum careers site."
+  },
+  {
+   "id": "lilly-advisor-swe-hyd-12847207",
+   "company": "Eli Lilly and Company",
+   "kind": "GCC / Product",
+   "title": "Advisor Software Engineer",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Software engineering"
+   ],
+   "posted": "2026-12-04",
+   "apply": "https://builtin.com/job/advisor-software-engineer/12847207",
+   "source": "https://builtin.com/job/advisor-software-engineer/12847207",
+   "salary": "Not stated",
+   "note": "Built In lists this as Expert/Leader; years of experience not shown on the listing — check the company careers page."
+  },
+  {
+   "id": "teladoc-swe3-hyd-12838207",
+   "company": "Teladoc Health",
+   "kind": "GCC / Product",
+   "title": "Software Engineer III",
+   "city": "Hyderabad",
+   "mode": "Flexible",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Software engineering"
+   ],
+   "posted": "2026-12-04",
+   "apply": "https://builtin.com/job/software-engineer-iii/12838207",
+   "source": "https://builtin.com/job/software-engineer-iii/12838207",
+   "salary": "Not stated",
+   "note": "Built In lists this as Senior level; years of experience not shown on the listing — check the company careers page."
+  },
+  {
+   "id": "protolabs-swe-dotnet-hyd-12836679",
+   "company": "Protolabs",
+   "kind": "GCC / Product",
+   "title": "Software Engineer – C#/.NET, Corp Systems",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "C#",
+    ".NET"
+   ],
+   "posted": "2026-12-04",
+   "apply": "https://builtin.com/job/software-engineer-c-net-corp-systems/12836679",
+   "source": "https://builtin.com/job/software-engineer-c-net-corp-systems/12836679",
+   "salary": "Not stated",
+   "note": "Built In lists this as Senior level; years of experience not shown on the listing — check the company careers page."
+  },
+  {
+   "id": "goodyear-swe-hyd-12494676",
+   "company": "The Goodyear Tire & Rubber Company",
+   "kind": "GCC / Product",
+   "title": "Software Engineer",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Software engineering"
+   ],
+   "posted": "2026-12-04",
+   "apply": "https://builtin.com/job/software-engineer-junior/12494676",
+   "source": "https://builtin.com/job/software-engineer-junior/12494676",
+   "salary": "Not stated",
+   "note": "Built In lists this as Junior; years of experience not shown on the listing — check the company careers page."
+  },
+  {
+   "id": "oaktree-assoc-swe-net-hyd-12741998",
+   "company": "Oaktree Capital Management",
+   "kind": "GCC / Product",
+   "title": "Associate – Software Engineer, Investment Systems & Integration (.NET)",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    ".NET",
+    "Integration"
+   ],
+   "posted": "2026-12-02",
+   "apply": "https://builtin.com/job/associate-software-engineer-investment-systems-and-integration-net-engineer/12741998",
+   "source": "https://builtin.com/job/associate-software-engineer-investment-systems-and-integration-net-engineer/12741998",
+   "salary": "Not stated",
+   "note": "Built In lists this as Senior level; years of experience not shown on the listing — check the company careers page."
+  },
+  {
+   "id": "parkplace-swe-hyd-12667943",
+   "company": "Park Place Technologies",
+   "kind": "GCC / Product",
+   "title": "Software Engineer (Direct Contract)",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Software engineering"
+   ],
+   "posted": "2026-12-01",
+   "apply": "https://builtin.com/job/software-engineer-direct-contract/12667943",
+   "source": "https://builtin.com/job/software-engineer-direct-contract/12667943",
+   "salary": "Not stated",
+   "note": "Built In lists this as Mid level; years of experience not shown on the listing — check the company careers page."
+  },
+  {
+   "id": "parkplace-assoc-swe-hyd-12667913",
+   "company": "Park Place Technologies",
+   "kind": "GCC / Product",
+   "title": "Associate Software Engineer (Direct Contract)",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Software engineering"
+   ],
+   "posted": "2026-12-01",
+   "apply": "https://builtin.com/job/associate-software-engineer-direct-contract/12667913",
+   "source": "https://builtin.com/job/associate-software-engineer-direct-contract/12667913",
+   "salary": "Not stated",
+   "note": "Built In lists this as Junior; years of experience not shown on the listing — check the company careers page."
+  },
+  {
+   "id": "vistex-assoc-dev-trainee-hyd-12643121",
+   "company": "Vistex",
+   "kind": "GCC / Product",
+   "title": "Associate Software Developer – Trainee",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Software development"
+   ],
+   "posted": "2026-12-01",
+   "apply": "https://builtin.com/job/associate-software-developer-trainee/12643121",
+   "source": "https://builtin.com/job/associate-software-developer-trainee/12643121",
+   "salary": "Not stated",
+   "note": "Built In lists this as Entry level; years of experience not shown on the listing — check the company careers page."
+  },
+  {
+   "id": "lloyds-swe2-hyd-12627569",
+   "company": "Lloyds Technology Centre",
+   "kind": "GCC / Product",
+   "title": "Software Engineer II",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Software engineering"
+   ],
+   "posted": "2026-12-01",
+   "apply": "https://builtin.com/job/software-engineer/12627569",
+   "source": "https://builtin.com/job/software-engineer/12627569",
+   "salary": "Not stated",
+   "note": "Built In lists this as Mid level; years of experience not shown on the listing — check the company careers page."
+  },
+  {
+   "id": "apollo-sr-swe2-remote-12872236",
+   "company": "Apollo.io",
+   "kind": "GCC / Product",
+   "title": "Senior Software Engineer II",
+   "city": "Remote India",
+   "mode": "Remote",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Software engineering"
+   ],
+   "posted": "2026-12-04",
+   "apply": "https://builtin.com/job/senior-software-engineer-ii/12872236",
+   "source": "https://builtin.com/job/senior-software-engineer-ii/12872236",
+   "salary": "Not stated",
+   "note": "Built In lists this as Senior level; years of experience not shown on the listing — check the company careers page."
+  },
+  {
+   "id": "apollo-staff-swe-remote-12872255",
+   "company": "Apollo.io",
+   "kind": "GCC / Product",
+   "title": "Staff Software Engineer",
+   "city": "Remote India",
+   "mode": "Remote",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Software engineering"
+   ],
+   "posted": "2026-12-04",
+   "apply": "https://builtin.com/job/staff-software-engineer/12872255",
+   "source": "https://builtin.com/job/staff-software-engineer/12872255",
+   "salary": "Not stated",
+   "note": "Built In lists this as Expert/Leader; years of experience not shown on the listing — check the company careers page."
+  },
+  {
+   "id": "coinbase-sr-swe-data-platform-remote-12805000",
+   "company": "Coinbase",
+   "kind": "GCC / Product",
+   "title": "Senior Software Engineer – Data Platform",
+   "city": "Remote India",
+   "mode": "Remote",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Data platform"
+   ],
+   "posted": "2026-12-03",
+   "apply": "https://builtin.com/job/senior-software-engineer-data-platform/12805000",
+   "source": "https://builtin.com/job/senior-software-engineer-data-platform/12805000",
+   "salary": "Not stated",
+   "note": "Built In lists this as Senior level; years of experience not shown on the listing — check the company careers page."
+  },
+  {
+   "id": "seismic-swe1-hyd-12605017",
+   "company": "Seismic",
+   "kind": "GCC / Product",
+   "title": "Software Engineer I",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Software engineering"
+   ],
+   "posted": "2026-11-30",
+   "apply": "https://builtin.com/job/software-engineer-i/12605017",
+   "source": "https://builtin.com/job/software-engineer-i/12605017",
+   "salary": "Not stated",
+   "note": "Built In lists this as Mid level; years of experience not shown on the listing — check the company careers page."
   }
  ]
 }
