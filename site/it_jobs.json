@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "scope": "Big IT services + GCCs/product companies · Hyderabad, Visakhapatnam, Remote India · all levels",
  "not_covered": "TCS, Infosys, HCLTech, Cognizant, Capgemini, LTIMindtree, Tech Mahindra and IBM career portals could not be read automatically today, and news only showed their BPO/voice walk-ins (listed in the Govt & Walk-ins tab), not dated tech roles. Search those portals directly for now.",
  "jobs": [
@@ -3134,6 +3134,104 @@
    "source": "https://builtin.com/job/software-engineer-i/12605017",
    "salary": "Not stated",
    "note": "Built In lists this as Mid level; years of experience not shown on the listing — check the company careers page."
+  },
+  {
+   "id": "servicenow-swe-go-k8s-hyd-12409050",
+   "company": "ServiceNow",
+   "kind": "GCC / Product",
+   "title": "Software Engineer (Go & Kubernetes)",
+   "city": "Hyderabad",
+   "mode": "Hybrid",
+   "expMin": 2,
+   "expMax": null,
+   "skills": [
+    "Go",
+    "Kubernetes",
+    "Operators/controllers",
+    "Containers",
+    "CI/CD",
+    "GitOps",
+    "Infrastructure as code",
+    "AWS/Azure/GCP"
+   ],
+   "posted": "2026-11-23",
+   "apply": "https://builtin.com/job/software-engineer-go-kubernetes/12409050",
+   "source": "https://builtin.com/job/software-engineer-go-kubernetes/12409050",
+   "salary": "Not stated",
+   "note": "Also on careers.servicenow.com."
+  },
+  {
+   "id": "optum-assoc-swe2-hyd-2375351",
+   "company": "Optum",
+   "kind": "GCC / Product",
+   "title": "Assoc Software Engineer II – 2375351",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": 0,
+   "expMax": null,
+   "skills": [
+    "Angular",
+    "Java",
+    "SQL",
+    "REST",
+    "Microservices",
+    "Kafka",
+    "Docker",
+    "Kubernetes"
+   ],
+   "posted": "2026-11-21",
+   "apply": "https://builtin.com/job/assoc-software-engineer-ii/12403725",
+   "source": "https://builtin.com/job/assoc-software-engineer-ii/12403725",
+   "salary": "Not stated",
+   "note": "Entry level. Search UnitedHealth Group careers for req 2375351."
+  },
+  {
+   "id": "jpmc-swe3-java-springboot-aws-hyd-12478732",
+   "company": "JPMorgan Chase",
+   "kind": "GCC / Product",
+   "title": "Software Engineer III – Java, Spring Boot, AWS",
+   "city": "Hyderabad",
+   "mode": "Hybrid",
+   "expMin": 3,
+   "expMax": null,
+   "skills": [
+    "Java",
+    "Spring Boot",
+    "AWS",
+    "SQL",
+    "Python",
+    "Databricks/Spark",
+    "CI/CD"
+   ],
+   "posted": "2026-11-25",
+   "apply": "https://builtin.com/job/software-engineer-iii-java-spring-boot-aws/12478732",
+   "source": "https://builtin.com/job/software-engineer-iii-java-spring-boot-aws/12478732",
+   "salary": "Not stated",
+   "note": "Apply via JPMorgan Chase careers."
+  },
+  {
+   "id": "jpmc-swe2-genai-hyd-12436328",
+   "company": "JPMorgan Chase",
+   "kind": "GCC / Product",
+   "title": "Software Engineer II (Java/Python/Go, AWS, agentic AI)",
+   "city": "Hyderabad",
+   "mode": "Hybrid",
+   "expMin": 2,
+   "expMax": null,
+   "skills": [
+    "Java/Python/Go",
+    "AWS",
+    "System design",
+    "CI/CD",
+    "LangGraph/AutoGen",
+    "RAG",
+    "MCP"
+   ],
+   "posted": "2026-11-24",
+   "apply": "https://builtin.com/job/software-engineer-ii/12436328",
+   "source": "https://builtin.com/job/software-engineer-ii/12436328",
+   "salary": "Not stated",
+   "note": "Apply via JPMorgan Chase careers."
   }
  ]
 }
