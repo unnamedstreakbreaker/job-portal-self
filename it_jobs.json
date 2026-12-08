@@ -3232,6 +3232,202 @@
    "source": "https://builtin.com/job/software-engineer-ii/12436328",
    "salary": "Not stated",
    "note": "Apply via JPMorgan Chase careers."
+  },
+  {
+   "id": "jpmc-se3-fullstack-hyd-12417042",
+   "company": "JPMorganChase",
+   "kind": "GCC / Product",
+   "title": "Software Engineer III – Fullstack",
+   "city": "Hyderabad",
+   "mode": "Hybrid",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Java",
+    "Fullstack"
+   ],
+   "posted": "2026-11-23",
+   "apply": "https://builtin.com/job/software-engineer-iii-fullstack/12417042",
+   "source": "https://builtin.com/job/software-engineer-iii-fullstack/12417042",
+   "salary": "Not stated",
+   "note": "Built In lists as mid level; check JPMorganChase careers for exact experience."
+  },
+  {
+   "id": "jpmc-se3-java-react-cloud-hyd-12417045",
+   "company": "JPMorganChase",
+   "kind": "GCC / Product",
+   "title": "Software Engineer III – Java, React, Cloud",
+   "city": "Hyderabad",
+   "mode": "Hybrid",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Java",
+    "React",
+    "Cloud"
+   ],
+   "posted": "2026-11-23",
+   "apply": "https://builtin.com/job/software-engineer-iii-fullstack/12417045",
+   "source": "https://builtin.com/job/software-engineer-iii-fullstack/12417045",
+   "salary": "Not stated",
+   "note": "Built In lists as mid level."
+  },
+  {
+   "id": "jpmc-se3-java-aws-kafka-hyd-12417002",
+   "company": "JPMorganChase",
+   "kind": "GCC / Product",
+   "title": "Software Engineer III – Java Backend, AWS, Kafka",
+   "city": "Hyderabad",
+   "mode": "Hybrid",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Java",
+    "AWS",
+    "Kafka"
+   ],
+   "posted": "2026-11-23",
+   "apply": "https://builtin.com/job/software-engineer-iii-java-backend-aws-kafka/12417002",
+   "source": "https://builtin.com/job/software-engineer-iii-java-backend-aws-kafka/12417002",
+   "salary": "Not stated",
+   "note": "Built In lists as mid level."
+  },
+  {
+   "id": "optum-se-hyd-12379511",
+   "company": "Optum",
+   "kind": "GCC / Product",
+   "title": "Software Engineer",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Software engineering"
+   ],
+   "posted": "2026-11-20",
+   "apply": "https://builtin.com/job/software-engineer/12379511",
+   "source": "https://builtin.com/job/software-engineer/12379511",
+   "salary": "Not stated",
+   "note": "Built In lists as junior level; search UnitedHealth Group careers for the req."
+  },
+  {
+   "id": "jpmc-se3-java-kafka-spark-hyd-11906418",
+   "company": "JPMorganChase",
+   "kind": "GCC / Product",
+   "title": "Software Engineer III – Java, Kafka, AWS (Big Data, Spark, Flink)",
+   "city": "Hyderabad",
+   "mode": "Hybrid",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Java",
+    "Kafka",
+    "AWS",
+    "Spark",
+    "Flink"
+   ],
+   "posted": "2026-11-19",
+   "apply": "https://builtin.com/job/software-engineer-iii-java-kafka-aws-bigdata-spark-flink/11906418",
+   "source": "https://builtin.com/job/software-engineer-iii-java-kafka-aws-bigdata-spark-flink/11906418",
+   "salary": "Not stated",
+   "note": "Reposted listing; Built In lists as mid level."
+  },
+  {
+   "id": "jpmc-se3-java-fullstack-react-hyd-12215220",
+   "company": "JPMorganChase",
+   "kind": "GCC / Product",
+   "title": "Software Engineer III – Java Fullstack, React, AWS, Microservices",
+   "city": "Hyderabad",
+   "mode": "Hybrid",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Java",
+    "React",
+    "AWS",
+    "Microservices"
+   ],
+   "posted": "2026-11-13",
+   "apply": "https://builtin.com/job/software-engineer-iii-java-fullstack-react-aws-microservices/12215220",
+   "source": "https://builtin.com/job/software-engineer-iii-java-fullstack-react-aws-microservices/12215220",
+   "salary": "Not stated",
+   "note": "Built In lists as senior level."
+  },
+  {
+   "id": "micron-se-it-enterprise-apps-hyd-12123439",
+   "company": "Micron Technology",
+   "kind": "GCC / Product",
+   "title": "Software Engineer – IT Enterprise Applications",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Enterprise applications"
+   ],
+   "posted": "2026-11-13",
+   "apply": "https://builtin.com/job/software-engineer-it-enterprise-applications/12123439",
+   "source": "https://builtin.com/job/software-engineer-it-enterprise-applications/12123439",
+   "salary": "Not stated",
+   "note": "Reposted listing; Built In lists as mid level."
+  },
+  {
+   "id": "jpmc-se3-hyd-12213219",
+   "company": "JPMorganChase",
+   "kind": "GCC / Product",
+   "title": "Software Engineer III",
+   "city": "Hyderabad",
+   "mode": "Hybrid",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Software engineering"
+   ],
+   "posted": "2026-11-13",
+   "apply": "https://builtin.com/job/software-engineer-iii/12213219",
+   "source": "https://builtin.com/job/software-engineer-iii/12213219",
+   "salary": "Not stated",
+   "note": "Built In lists as mid level."
+  },
+  {
+   "id": "servicenow-sr-staff-data-platform-hyd-12157681",
+   "company": "ServiceNow",
+   "kind": "GCC / Product",
+   "title": "Senior Staff Data Platform Software Engineer (Java Distributed Systems & Kafka)",
+   "city": "Hyderabad",
+   "mode": "Hybrid",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Java",
+    "Distributed systems",
+    "Kafka"
+   ],
+   "posted": "2026-11-10",
+   "apply": "https://builtin.com/job/senior-staff-data-platform-software-engineer-java-distributed-systems-kafka/12157681",
+   "source": "https://builtin.com/job/senior-staff-data-platform-software-engineer-java-distributed-systems-kafka/12157681",
+   "salary": "Not stated",
+   "note": "Built In lists as senior level."
+  },
+  {
+   "id": "newrelic-sem-db-observability-hyd-11601322",
+   "company": "New Relic",
+   "kind": "GCC / Product",
+   "title": "Software Engineer Manager (Database Observability)",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Databases",
+    "Observability",
+    "Engineering management"
+   ],
+   "posted": "2026-11-05",
+   "apply": "https://builtin.com/job/software-engineer-manager-database-observability/11601322",
+   "source": "https://builtin.com/job/software-engineer-manager-database-observability/11601322",
+   "salary": "Not stated",
+   "note": "Reposted listing; Built In lists as expert/leader level."
   }
  ]
 }
