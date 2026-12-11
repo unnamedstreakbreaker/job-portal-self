@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "scope": "Big IT services + GCCs/product companies · Hyderabad, Visakhapatnam, Remote India · all levels",
  "not_covered": "TCS, Infosys, HCLTech, Cognizant, Capgemini, LTIMindtree, Tech Mahindra and IBM career portals could not be read automatically today, and news only showed their BPO/voice walk-ins (listed in the Govt & Walk-ins tab), not dated tech roles. Search those portals directly for now.",
  "jobs": [
@@ -4453,6 +4453,137 @@
    "source": "https://careersat.tech/jobs/evora-servicenow-developer-fsm-csm",
    "salary": "Not stated",
    "note": "Multi-location (Bengaluru, Hyderabad, Noida); 2 days/week office."
+  },
+  {
+   "id": "jll-fde-req554006",
+   "company": "JLL",
+   "kind": "GCC / Enterprise",
+   "title": "Forward Deployed Engineer",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Python",
+    "LLM / agentic apps",
+    "Amazon Bedrock",
+    "MCP",
+    "TypeScript",
+    "Enterprise integrations"
+   ],
+   "posted": "2026-12-09",
+   "apply": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Hyderabad-TS/Forward-Deployed-Engineer_REQ554006",
+   "source": "https://careersat.tech/jobs/jll-forward-deployed-engineer",
+   "salary": "Not stated",
+   "note": "Apply by 16 Dec 2026 per listing; experience range not stated."
+  },
+  {
+   "id": "gevernova-fpga-r5053430",
+   "company": "GE Vernova",
+   "kind": "GCC / Enterprise",
+   "title": "FPGA Development Engineer (2024–2026 batches)",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": 0,
+   "expMax": 2,
+   "skills": [
+    "FPGA",
+    "VHDL",
+    "Verilog",
+    "Quartus II",
+    "Libero SoC",
+    "Model-Based Design"
+   ],
+   "posted": "2026-12-09",
+   "apply": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Hyderabad/FPGA-development-Engineer_R5053430-2",
+   "source": "https://careersat.tech/jobs/ge-vernova-fpga-development-engineer",
+   "salary": "Not stated",
+   "note": "Targets 2024–2026 graduates (B.E./M.E.)."
+  },
+  {
+   "id": "genpact-data-engineer-5b-jr10040105",
+   "company": "Genpact",
+   "kind": "IT Services",
+   "title": "Data Engineer 5B (2024–2026 batches)",
+   "city": "Hyderabad",
+   "mode": "Hybrid",
+   "expMin": 0,
+   "expMax": 2,
+   "skills": [
+    "Databricks",
+    "Python",
+    "Snowflake",
+    "Unix shell",
+    "Data engineering"
+   ],
+   "posted": "2026-12-09",
+   "apply": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Data-Engineer-5B_JR10040105",
+   "source": "https://careersat.tech/jobs/genpact-data-engineer-5b",
+   "salary": "~₹9.8–10.8 LPA (third-party estimate)",
+   "note": "Hafeezpet office; apply by 20 Jan 2027 per listing."
+  },
+  {
+   "id": "wipro-ops-engineer-l1-224711",
+   "company": "Wipro",
+   "kind": "IT Services",
+   "title": "Ops Engineer L1 – Active Directory",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": 1,
+   "expMax": 3,
+   "skills": [
+    "Active Directory",
+    "Access management",
+    "User provisioning",
+    "Windows Server"
+   ],
+   "posted": "2026-12-08",
+   "apply": "https://careers.wipro.com/job/OPS-ENGINEER-L1/224711-en_US",
+   "source": "https://careersat.tech/jobs/wipro-ops-engineer-l1",
+   "salary": "Not stated",
+   "note": ""
+  },
+  {
+   "id": "epiq-product-support-analyst-r0035413",
+   "company": "Epiq",
+   "kind": "Product",
+   "title": "Product Support Analyst (eDiscovery)",
+   "city": "Hyderabad",
+   "mode": "Hybrid",
+   "expMin": 1,
+   "expMax": 3,
+   "skills": [
+    "SQL",
+    "AWS / Azure",
+    "Jira Service Management",
+    "eDiscovery tools"
+   ],
+   "posted": "2026-12-08",
+   "apply": "https://epiqsystems.wd503.myworkdayjobs.com/Epiq_Careers/job/IND-Hyderabad-Sohini-Tech-Park-3rd-Floor-Financial-District/Product-Support-Analyst_R0035413",
+   "source": "https://careersat.tech/jobs/epiq-product-support-analyst",
+   "salary": "Not stated",
+   "note": "Financial District office. Salary shown on aggregator in USD — likely not the India figure."
+  },
+  {
+   "id": "globallogic-assoc-analyst-irc308375",
+   "company": "GlobalLogic",
+   "kind": "IT Services",
+   "title": "Associate Analyst – Freshers (Data Annotation, non-voice, contract)",
+   "city": "Hyderabad",
+   "mode": "Remote",
+   "expMin": 0,
+   "expMax": 1,
+   "skills": [
+    "Data annotation",
+    "Image annotation",
+    "LiDAR annotation",
+    "English"
+   ],
+   "posted": "2026-12-09",
+   "apply": "https://www.globallogic.com/careers/associate-analyst-freshers-non-technical-non-voice-on-contract-irc308375/",
+   "source": "https://careersat.tech/jobs/globallogic-associate-analyst-freshers-non-technical-non-voice-on-cont",
+   "salary": "Not stated",
+   "note": "Described as a one-month remote contract."
   }
  ]
 }
