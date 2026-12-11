@@ -4457,7 +4457,7 @@
   {
    "id": "jll-fde-req554006",
    "company": "JLL",
-   "kind": "GCC / Enterprise",
+   "kind": "GCC / Product",
    "title": "Forward Deployed Engineer",
    "city": "Hyderabad",
    "mode": "On-site",
@@ -4480,7 +4480,7 @@
   {
    "id": "gevernova-fpga-r5053430",
    "company": "GE Vernova",
-   "kind": "GCC / Enterprise",
+   "kind": "GCC / Product",
    "title": "FPGA Development Engineer (2024–2026 batches)",
    "city": "Hyderabad",
    "mode": "On-site",
@@ -4546,7 +4546,7 @@
   {
    "id": "epiq-product-support-analyst-r0035413",
    "company": "Epiq",
-   "kind": "Product",
+   "kind": "GCC / Product",
    "title": "Product Support Analyst (eDiscovery)",
    "city": "Hyderabad",
    "mode": "Hybrid",
