@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "scope": "Big IT services + GCCs/product companies · Hyderabad, Visakhapatnam, Remote India · all levels",
  "not_covered": "TCS, Infosys, HCLTech, Cognizant, Capgemini, LTIMindtree, Tech Mahindra and IBM career portals could not be read automatically today, and news only showed their BPO/voice walk-ins (listed in the Govt & Walk-ins tab), not dated tech roles. Search those portals directly for now.",
  "jobs": [
@@ -4584,6 +4584,138 @@
    "source": "https://careersat.tech/jobs/globallogic-associate-analyst-freshers-non-technical-non-voice-on-cont",
    "salary": "Not stated",
    "note": "Described as a one-month remote contract."
+  },
+  {
+   "id": "jpmc-se3-react-12161889",
+   "company": "JPMorganChase",
+   "kind": "GCC / Product",
+   "title": "Software Engineer III – React Developer",
+   "city": "Hyderabad",
+   "mode": "Hybrid",
+   "expMin": 3,
+   "expMax": null,
+   "skills": [
+    "React",
+    "JavaScript",
+    "TypeScript",
+    "HTML/CSS",
+    "Java/Spring Boot"
+   ],
+   "posted": "2026-12-04",
+   "apply": "https://builtin.com/job/software-engineer-iii-react-developer/12161889",
+   "source": "https://builtin.com/job/software-engineer-iii-react-developer/12161889",
+   "salary": "Not stated",
+   "note": "Reposted listing."
+  },
+  {
+   "id": "digitalocean-sse2-doks-12831207",
+   "company": "DigitalOcean",
+   "kind": "GCC / Product",
+   "title": "Senior Software Engineer II – DigitalOcean Kubernetes (DOKS)",
+   "city": "Hyderabad",
+   "mode": "Hybrid",
+   "expMin": 8,
+   "expMax": null,
+   "skills": [
+    "Kubernetes",
+    "Go",
+    "Linux",
+    "Container runtimes",
+    "SRE/SLOs"
+   ],
+   "posted": "2026-12-04",
+   "apply": "https://builtin.com/job/senior-software-engineer-ii-digitalocean-kubernetes-doks/12831207",
+   "source": "https://builtin.com/job/senior-software-engineer-ii-digitalocean-kubernetes-doks/12831207",
+   "salary": "Not stated",
+   "note": ""
+  },
+  {
+   "id": "transunion-sr-dev-java-fs-12140786",
+   "company": "TransUnion",
+   "kind": "GCC / Product",
+   "title": "Sr Developer, Application Development (Java Full Stack)",
+   "city": "Hyderabad",
+   "mode": "Hybrid",
+   "expMin": 8,
+   "expMax": null,
+   "skills": [
+    "Java/Spring Boot",
+    "Angular/React",
+    "AWS/GCP",
+    "Docker/Kubernetes",
+    "Kafka"
+   ],
+   "posted": "2026-12-03",
+   "apply": "https://builtin.com/job/sr-developer-application-development-java-full-stack/12140786",
+   "source": "https://builtin.com/job/sr-developer-application-development-java-full-stack/12140786",
+   "salary": "Not stated",
+   "note": "Office at least 2 days a week; reposted listing."
+  },
+  {
+   "id": "micron-ssd-firmware-12504095",
+   "company": "Micron Technology",
+   "kind": "GCC / Product",
+   "title": "Engineer, SSD Firmware",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": 5,
+   "expMax": null,
+   "skills": [
+    "Embedded firmware",
+    "C",
+    "PCIe/NVMe",
+    "NAND flash",
+    "Scripting"
+   ],
+   "posted": "2026-12-04",
+   "apply": "https://builtin.com/job/engineer-ssd-firmware/12504095",
+   "source": "https://builtin.com/job/engineer-ssd-firmware/12504095",
+   "salary": "Not stated",
+   "note": "Reposted listing."
+  },
+  {
+   "id": "aerospace-adv-sw-engr-12823736",
+   "company": "The Aerospace Corporation",
+   "kind": "GCC / Product",
+   "title": "Advanced Software Engineer",
+   "city": "Hyderabad",
+   "mode": "Hybrid",
+   "expMin": 5,
+   "expMax": 8,
+   "skills": [
+    "Python",
+    "AI/ML & agentic AI",
+    "SQL Server/PostgreSQL",
+    "Java/Spring Boot",
+    "React"
+   ],
+   "posted": "2026-12-04",
+   "apply": "https://builtin.com/job/advanced-software-engr/12823736",
+   "source": "https://builtin.com/job/advanced-software-engr/12823736",
+   "salary": "Not stated",
+   "note": ""
+  },
+  {
+   "id": "aerospace-embedded-engr2-12849342",
+   "company": "The Aerospace Corporation",
+   "kind": "GCC / Product",
+   "title": "Embedded Engineer II",
+   "city": "Remote India",
+   "mode": "Remote or Hybrid",
+   "expMin": 2,
+   "expMax": null,
+   "skills": [
+    "C/C++",
+    "Python",
+    "Embedded software V&V",
+    "Avionics",
+    "Debuggers/simulators"
+   ],
+   "posted": "2026-12-04",
+   "apply": "https://builtin.com/job/embedded-engr-ii/12849342",
+   "source": "https://builtin.com/job/embedded-engr-ii/12849342",
+   "salary": "Not stated",
+   "note": "Listing says 2 India locations, remote or hybrid."
   }
  ]
 }
