@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "scope": "Big IT services + GCCs/product companies · Hyderabad, Visakhapatnam, Remote India · all levels",
  "not_covered": "TCS, Infosys, HCLTech, Cognizant, Capgemini, LTIMindtree, Tech Mahindra and IBM career portals could not be read automatically today, and news only showed their BPO/voice walk-ins (listed in the Govt & Walk-ins tab), not dated tech roles. Search those portals directly for now.",
  "jobs": [
@@ -4716,6 +4716,50 @@
    "source": "https://builtin.com/job/embedded-engr-ii/12849342",
    "salary": "Not stated",
    "note": "Listing says 2 India locations, remote or hybrid."
+  },
+  {
+   "id": "micron-siem-12504095b",
+   "company": "Micron Technology",
+   "kind": "GCC / Product",
+   "title": "Staff SIEM Engineer",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "SIEM",
+    "KQL",
+    "SPL",
+    "Python",
+    "EDR"
+   ],
+   "posted": "2026-12-04",
+   "apply": "https://builtin.com/job/sr-detection-engineer/11598464",
+   "source": "https://builtin.com/job/sr-detection-engineer/11598464",
+   "salary": "Not stated",
+   "note": "Senior level; reposted."
+  },
+  {
+   "id": "wf-data-mgmt-analyst-12363970",
+   "company": "Wells Fargo",
+   "kind": "GCC / Product",
+   "title": "Data Management Analyst",
+   "city": "Hyderabad",
+   "mode": "Hybrid",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Python",
+    "SQL",
+    "ETL",
+    "Parquet",
+    "GenAI"
+   ],
+   "posted": "2026-12-04",
+   "apply": "https://builtin.com/job/data-management-analyst/12363970",
+   "source": "https://builtin.com/job/data-management-analyst/12363970",
+   "salary": "Not stated",
+   "note": "Junior level; reposted."
   }
  ]
 }
