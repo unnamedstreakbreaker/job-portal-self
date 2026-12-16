@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "scope": "Big IT services + GCCs/product companies · Hyderabad, Visakhapatnam, Remote India · all levels",
  "not_covered": "TCS, Infosys, HCLTech, Cognizant, Capgemini, LTIMindtree, Tech Mahindra and IBM career portals could not be read automatically today, and news only showed their BPO/voice walk-ins (listed in the Govt & Walk-ins tab), not dated tech roles. Search those portals directly for now.",
  "jobs": [
@@ -4760,6 +4760,285 @@
    "source": "https://builtin.com/job/data-management-analyst/12363970",
    "salary": "Not stated",
    "note": "Junior level; reposted."
+  },
+  {
+   "id": "bi-12837420",
+   "company": "DTCC",
+   "kind": "GCC / Product",
+   "title": "Database Engineering Associate",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Amazon RDS",
+    "Aurora PostgreSQL",
+    "AWS",
+    "Azure",
+    "Infrastructure as Code",
+    "Linux"
+   ],
+   "posted": "2026-12-04",
+   "apply": "https://builtin.com/job/database-engineering-associate/12837420",
+   "source": "https://builtin.com/job/database-engineering-associate/12837420",
+   "salary": "Not stated",
+   "note": "Listed on Built In; posted date estimated from \"days ago\" — confirm on the company careers page."
+  },
+  {
+   "id": "bi-12308440",
+   "company": "Kotak Mahindra Bank",
+   "kind": "GCC / Product",
+   "title": "Software Engineering II – Support Services",
+   "city": "Hyderabad",
+   "mode": "On-site or Remote",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Agile",
+    "AWS",
+    "Azure",
+    "Camunda",
+    "CI/CD",
+    "DevOps"
+   ],
+   "posted": "2026-12-04",
+   "apply": "https://builtin.com/job/software-engineering-ii-support-services-0748-7506-1102776/12308440",
+   "source": "https://builtin.com/job/software-engineering-ii-support-services-0748-7506-1102776/12308440",
+   "salary": "Not stated",
+   "note": "Listed on Built In; posted date estimated from \"days ago\" — confirm on the company careers page."
+  },
+  {
+   "id": "bi-12315870",
+   "company": "Micron Technology",
+   "kind": "GCC / Product",
+   "title": "Staff Engineer, Product Engineering",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "C",
+    "Python",
+    "Perl",
+    "NAND Flash",
+    "Semiconductor testers"
+   ],
+   "posted": "2026-11-18",
+   "apply": "https://builtin.com/job/staff-engineer-product-engineering/12315870",
+   "source": "https://builtin.com/job/staff-engineer-product-engineering/12315870",
+   "salary": "Not stated",
+   "note": "Listed on Built In; posted date estimated from \"days ago\" — confirm on the company careers page."
+  },
+  {
+   "id": "bi-11057608",
+   "company": "Micron Technology",
+   "kind": "GCC / Product",
+   "title": "Senior/Staff Memory Design Engineer",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "ASIC",
+    "CMOS",
+    "DDR5",
+    "DRAM",
+    "AI/ML"
+   ],
+   "posted": "2026-12-04",
+   "apply": "https://builtin.com/job/staff-memory-design-engineer/11057608",
+   "source": "https://builtin.com/job/staff-memory-design-engineer/11057608",
+   "salary": "Not stated",
+   "note": "Listed on Built In; posted date estimated from \"days ago\" — confirm on the company careers page."
+  },
+  {
+   "id": "bi-12264211",
+   "company": "Wise",
+   "kind": "GCC / Product",
+   "title": "Engineering Lead",
+   "city": "Hyderabad",
+   "mode": "Hybrid",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Distributed systems",
+    "Event-driven architecture",
+    "Computer vision",
+    "CI/CD"
+   ],
+   "posted": "2026-11-16",
+   "apply": "https://builtin.com/job/engineering-lead/12264211",
+   "source": "https://builtin.com/job/engineering-lead/12264211",
+   "salary": "Not stated",
+   "note": "Listed on Built In; posted date estimated from \"days ago\" — confirm on the company careers page."
+  },
+  {
+   "id": "bi-12264206",
+   "company": "Wise",
+   "kind": "GCC / Product",
+   "title": "Engineering Manager – APAC OKYC",
+   "city": "Hyderabad",
+   "mode": "Hybrid",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Java 17+",
+    "Spring Boot",
+    "Microservices",
+    "Distributed systems"
+   ],
+   "posted": "2026-11-16",
+   "apply": "https://builtin.com/job/engineering-manager-apac-okyc/12264206",
+   "source": "https://builtin.com/job/engineering-manager-apac-okyc/12264206",
+   "salary": "Not stated",
+   "note": "Listed on Built In; posted date estimated from \"days ago\" — confirm on the company careers page."
+  },
+  {
+   "id": "bi-12838223",
+   "company": "Teladoc Health",
+   "kind": "GCC / Product",
+   "title": "Senior Manager, Software Engineering – Oracle Financials",
+   "city": "Hyderabad",
+   "mode": "On-site or Remote",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Oracle Financials",
+    "BI Publisher",
+    "FBDI",
+    "HDL",
+    "OAuth 2.0"
+   ],
+   "posted": "2026-12-04",
+   "apply": "https://builtin.com/job/senior-manager-software-engineering-oracle-financials/12838223",
+   "source": "https://builtin.com/job/senior-manager-software-engineering-oracle-financials/12838223",
+   "salary": "Not stated",
+   "note": "Listed on Built In; posted date estimated from \"days ago\" — confirm on the company careers page."
+  },
+  {
+   "id": "bi-12804969",
+   "company": "Coinbase",
+   "kind": "GCC / Product",
+   "title": "Senior Engineering Manager",
+   "city": "Remote India",
+   "mode": "Remote",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Data platforms",
+    "Data lakes",
+    "Blockchain infrastructure",
+    "Analytics"
+   ],
+   "posted": "2026-12-03",
+   "apply": "https://builtin.com/job/senior-engineering-manager/12804969",
+   "source": "https://builtin.com/job/senior-engineering-manager/12804969",
+   "salary": "Not stated",
+   "note": "Listed on Built In; posted date estimated from \"days ago\" — confirm on the company careers page."
+  },
+  {
+   "id": "bi-12592557",
+   "company": "JPMorganChase",
+   "kind": "GCC / Product",
+   "title": "Senior Manager of Software Engineering – Java, React, AWS",
+   "city": "Hyderabad",
+   "mode": "Hybrid",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Java",
+    "React",
+    "AWS",
+    "Cassandra",
+    "Cloud Foundry"
+   ],
+   "posted": "2026-11-28",
+   "apply": "https://builtin.com/job/senior-manager-software-engineering-java-react-aws/12592557",
+   "source": "https://builtin.com/job/senior-manager-software-engineering-java-react-aws/12592557",
+   "salary": "Not stated",
+   "note": "Listed on Built In; posted date estimated from \"days ago\" — confirm on the company careers page."
+  },
+  {
+   "id": "bi-12861055",
+   "company": "Bristol Myers Squibb",
+   "kind": "GCC / Product",
+   "title": "Senior Engineering Manager – Martech Capabilities",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Agile",
+    "AWS",
+    "JIRA",
+    "Confluence"
+   ],
+   "posted": "2026-12-04",
+   "apply": "https://builtin.com/job/senior-engineering-manager-martech-capabilities/12861055",
+   "source": "https://builtin.com/job/senior-engineering-manager-martech-capabilities/12861055",
+   "salary": "Not stated",
+   "note": "Listed on Built In; posted date estimated from \"days ago\" — confirm on the company careers page."
+  },
+  {
+   "id": "bi-10001569",
+   "company": "SimCorp",
+   "kind": "GCC / Product",
+   "title": "Engineering Manager",
+   "city": "Hyderabad",
+   "mode": "Hybrid",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Investment management software",
+    "IBOR",
+    "AI"
+   ],
+   "posted": "2026-12-04",
+   "apply": "https://builtin.com/job/engineering-manager/10001569",
+   "source": "https://builtin.com/job/engineering-manager/10001569",
+   "salary": "Not stated",
+   "note": "Listed on Built In; posted date estimated from \"days ago\" — confirm on the company careers page."
+  },
+  {
+   "id": "bi-12888275",
+   "company": "NTT DATA",
+   "kind": "IT Services",
+   "title": "Manager, Development Engineering",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Agile",
+    "Scrum",
+    "Kanban"
+   ],
+   "posted": "2026-12-04",
+   "apply": "https://builtin.com/job/manager-development-engineering/12888275",
+   "source": "https://builtin.com/job/manager-development-engineering/12888275",
+   "salary": "Not stated",
+   "note": "Listed on Built In; posted date estimated from \"days ago\" — confirm on the company careers page."
+  },
+  {
+   "id": "bi-12869090",
+   "company": "Optum",
+   "kind": "GCC / Product",
+   "title": "Senior Director Software Engineering – Digital Transformation, AI",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Agentic AI",
+    "Cloud-native architecture",
+    "DevSecOps",
+    "APIs"
+   ],
+   "posted": "2026-12-04",
+   "apply": "https://builtin.com/job/senior-director-software-engineering-digital-transformation-ai/12869090",
+   "source": "https://builtin.com/job/senior-director-software-engineering-digital-transformation-ai/12869090",
+   "salary": "Not stated",
+   "note": "Listed on Built In; posted date estimated from \"days ago\" — confirm on the company careers page."
   }
  ]
 }
