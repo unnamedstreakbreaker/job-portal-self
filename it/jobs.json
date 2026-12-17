@@ -24896,6 +24896,46 @@
    "hrPhone": "",
    "redFlags": [],
    "note": "Contract (AI-training style); header says full-time, body says contract. Listed on Jobfound (aggregator, not affiliated with employer); no direct employer apply link shown — verify on the company's careers page. Salary is as shown by the aggregator and may be an estimate."
+  },
+  {
+   "id": "iqvia-ai-ml-intern-r1581771-bengaluru",
+   "company": "IQVIA",
+   "kind": "GCC / Product",
+   "type": "Internship",
+   "walkin": false,
+   "title": "AI/ML Intern (R1581771)",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "district": "",
+   "alsoCities": [
+    "Kochi"
+   ],
+   "mode": "Hybrid",
+   "expMin": 0,
+   "expMax": 0,
+   "skills": [
+    "Python",
+    "Statistics",
+    "Linear algebra",
+    "Machine learning",
+    "pandas",
+    "NumPy",
+    "scikit-learn"
+   ],
+   "qualification": "Currently pursuing a degree in Computer Science, Engineering, Mathematics, Statistics or related field",
+   "eligibility": "Current students only",
+   "posted": "2026-12-15",
+   "applyBy": "",
+   "salary": "",
+   "apply": "https://jobs.iqvia.com/en/jobs/R1581771-0",
+   "source": "freshershunt.in (reposted 15 Dec 2026); IQVIA careers",
+   "established": true,
+   "official": true,
+   "corroborated": true,
+   "hrEmail": "",
+   "hrPhone": "",
+   "redFlags": [],
+   "note": "Reposted requisition (an earlier posting closed 25 Nov); stipend and duration not published — confirm on IQVIA's careers page."
   }
  ],
  "ap_districts": [
