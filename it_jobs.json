@@ -5445,6 +5445,73 @@
    "source": "https://builtin.com/job/senior-consultant-cybersecurity-engineering-operations/12743287",
    "salary": "Not stated",
    "note": "Listed on Built In Hyderabad page as remote; senior level."
+  },
+  {
+   "id": "optum-dir-se-12794370",
+   "company": "Optum",
+   "kind": "GCC / Product",
+   "title": "Director Software Engineering",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Agentic AI",
+    "AWS",
+    "Azure",
+    "DevSecOps",
+    "Snowflake",
+    "Generative AI"
+   ],
+   "posted": "2026-12-03",
+   "apply": "https://builtin.com/job/director-software-engineering/12794370",
+   "source": "https://builtin.com/job/director-software-engineering/12794370",
+   "salary": "Not stated",
+   "note": "Expert/Leader level. Posted date estimated from listing age."
+  },
+  {
+   "id": "optum-dir-se-12794280",
+   "company": "Optum",
+   "kind": "GCC / Product",
+   "title": "Director Software Engineering (platform / DevOps)",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "AWS",
+    "Azure",
+    "Kubernetes",
+    "Terraform",
+    "Java",
+    "Microservices"
+   ],
+   "posted": "2026-12-03",
+   "apply": "https://builtin.com/job/director-software-engineering/12794280",
+   "source": "https://builtin.com/job/director-software-engineering/12794280",
+   "salary": "Not stated",
+   "note": "Expert/Leader level. Posted date estimated from listing age."
+  },
+  {
+   "id": "jpmc-dir-se-12417007",
+   "company": "JPMorganChase",
+   "kind": "GCC / Product",
+   "title": "Director of Software Engineering",
+   "city": "Hyderabad",
+   "mode": "Hybrid",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Agentic AI",
+    "Cloud-Native",
+    "Automated Testing",
+    "SDLC"
+   ],
+   "posted": "2026-12-03",
+   "apply": "https://builtin.com/job/director-software-engineering/12417007",
+   "source": "https://builtin.com/job/director-software-engineering/12417007",
+   "salary": "Not stated",
+   "note": "Reposted listing. Posted date estimated from listing age."
   }
  ]
 }
