@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "scope": "Big IT services + GCCs/product companies · Hyderabad, Visakhapatnam, Remote India · all levels",
  "not_covered": "TCS, Infosys, HCLTech, Cognizant, Capgemini, LTIMindtree, Tech Mahindra and IBM career portals could not be read automatically today, and news only showed their BPO/voice walk-ins (listed in the Govt & Walk-ins tab), not dated tech roles. Search those portals directly for now.",
  "jobs": [
@@ -5039,6 +5039,412 @@
    "source": "https://builtin.com/job/senior-director-software-engineering-digital-transformation-ai/12869090",
    "salary": "Not stated",
    "note": "Listed on Built In; posted date estimated from \"days ago\" — confirm on the company careers page."
+  },
+  {
+   "id": "microsoft-12850402",
+   "company": "Microsoft",
+   "kind": "GCC / Product",
+   "title": "Data Analyst II",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Power BI",
+    "Python",
+    "SQL"
+   ],
+   "posted": "2026-12-04",
+   "apply": "https://builtin.com/job/data-analyst-ii/12850402",
+   "source": "https://builtin.com/job/data-analyst-ii/12850402",
+   "salary": "Not stated",
+   "note": "Mid level."
+  },
+  {
+   "id": "lloyds-technology-ce-12699074",
+   "company": "Lloyds Technology Centre",
+   "kind": "GCC / Product",
+   "title": "Data Analyst",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "ETL",
+    "Genesys Cloud",
+    "Power BI",
+    "SQL"
+   ],
+   "posted": "2026-12-01",
+   "apply": "https://builtin.com/job/data-analyst/12699074",
+   "source": "https://builtin.com/job/data-analyst/12699074",
+   "salary": "Not stated",
+   "note": "Mid level."
+  },
+  {
+   "id": "softmason-technologi-12628657",
+   "company": "Softmason Technologies",
+   "kind": "IT Services",
+   "title": "Data Analyst",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Excel",
+    "Pandas",
+    "NumPy",
+    "Power BI",
+    "Python"
+   ],
+   "posted": "2026-12-01",
+   "apply": "https://builtin.com/job/data-analyst/12628657",
+   "source": "https://builtin.com/job/data-analyst/12628657",
+   "salary": "Not stated",
+   "note": "Junior level; listed for 3 locations."
+  },
+  {
+   "id": "capco-12767678",
+   "company": "Capco",
+   "kind": "IT Services",
+   "title": "Senior Data Analyst – GCP BigQuery",
+   "city": "Hyderabad",
+   "mode": "Hybrid",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "BigQuery",
+    "Dataflow",
+    "Dataproc",
+    "Composer",
+    "ELT"
+   ],
+   "posted": "2026-12-03",
+   "apply": "https://builtin.com/job/senior-data-analyst-gcp-big-query/12767678",
+   "source": "https://builtin.com/job/senior-data-analyst-gcp-big-query/12767678",
+   "salary": "Not stated",
+   "note": "Senior level; remote or hybrid."
+  },
+  {
+   "id": "solenis-12507380",
+   "company": "Solenis",
+   "kind": "GCC / Product",
+   "title": "Data Analyst",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Excel",
+    "KNIME",
+    "Power Automate",
+    "Power BI",
+    "Python"
+   ],
+   "posted": "2026-11-26",
+   "apply": "https://builtin.com/job/data-analyst/12507380",
+   "source": "https://builtin.com/job/data-analyst/12507380",
+   "salary": "Not stated",
+   "note": "Junior level."
+  },
+  {
+   "id": "loyalty-juggernaut-12465806",
+   "company": "Loyalty Juggernaut",
+   "kind": "GCC / Product",
+   "title": "Data Analyst (Loyalty Analytics & Financial Reporting)",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Redshift",
+    "BigQuery",
+    "Excel",
+    "Pandas"
+   ],
+   "posted": "2026-11-25",
+   "apply": "https://builtin.com/job/data-analyst-loyalty-analytics-financial-reporting/12465806",
+   "source": "https://builtin.com/job/data-analyst-loyalty-analytics-financial-reporting/12465806",
+   "salary": "Not stated",
+   "note": "Mid level."
+  },
+  {
+   "id": "bilvantis-technologi-12595543",
+   "company": "Bilvantis Technologies",
+   "kind": "IT Services",
+   "title": "GCP Data Engineering – Senior Programmer Analyst (3–5 yrs)",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "BigQuery",
+    "Dataflow",
+    "Cloud SQL",
+    "Dataform",
+    "CI/CD"
+   ],
+   "posted": "2026-11-29",
+   "apply": "https://builtin.com/job/gcp-data-engineering-senior-programmer-analyst-exp-3-yrs-5-yrs/12595543",
+   "source": "https://builtin.com/job/gcp-data-engineering-senior-programmer-analyst-exp-3-yrs-5-yrs/12595543",
+   "salary": "Not stated",
+   "note": "3–5 years per title; 4 locations."
+  },
+  {
+   "id": "bilvantis-technologi-12595542",
+   "company": "Bilvantis Technologies",
+   "kind": "IT Services",
+   "title": "GCP Data Engineering – Lead Programmer Analyst (5–8 yrs)",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "BigQuery",
+    "Airflow",
+    "Dataflow",
+    "Cloud SQL"
+   ],
+   "posted": "2026-11-29",
+   "apply": "https://builtin.com/job/gcp-data-engineering-lead-programmer-analyst-exp-5-yrs-8-yrs/12595542",
+   "source": "https://builtin.com/job/gcp-data-engineering-lead-programmer-analyst-exp-5-yrs-8-yrs/12595542",
+   "salary": "Not stated",
+   "note": "5–8 years per title; 4 locations."
+  },
+  {
+   "id": "sia-partners-12768756",
+   "company": "Sia Partners",
+   "kind": "GCC / Product",
+   "title": "Senior Data Analyst (Hyderabad)",
+   "city": "Hyderabad",
+   "mode": "Remote",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Power BI",
+    "DAX",
+    "Power Query",
+    "SQL",
+    "Azure"
+   ],
+   "posted": "2026-12-03",
+   "apply": "https://builtin.com/job/senior-data-analyst-hyderabad/12768756",
+   "source": "https://builtin.com/job/senior-data-analyst-hyderabad/12768756",
+   "salary": "Not stated",
+   "note": "Senior level."
+  },
+  {
+   "id": "cardinal-health-12672927",
+   "company": "Cardinal Health",
+   "kind": "GCC / Product",
+   "title": "Analyst, Data Engineering",
+   "city": "Hyderabad",
+   "mode": "Remote",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Airflow",
+    "Spark",
+    "AWS",
+    "Azure",
+    "BigQuery"
+   ],
+   "posted": "2026-12-01",
+   "apply": "https://builtin.com/job/analyst-data-engineering/12672927",
+   "source": "https://builtin.com/job/analyst-data-engineering/12672927",
+   "salary": "Not stated",
+   "note": "Junior level."
+  },
+  {
+   "id": "convatec-12600432",
+   "company": "Convatec",
+   "kind": "GCC / Product",
+   "title": "Data Governance Analyst (MS Purview)",
+   "city": "Hyderabad",
+   "mode": "Hybrid",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Microsoft Purview",
+    "SAP S/4HANA"
+   ],
+   "posted": "2026-11-30",
+   "apply": "https://builtin.com/job/data-governance-analyst-ms-purview/12600432",
+   "source": "https://builtin.com/job/data-governance-analyst-ms-purview/12600432",
+   "salary": "Not stated",
+   "note": "Mid level; remote or hybrid."
+  },
+  {
+   "id": "bristol-myers-squibb-12160425",
+   "company": "Bristol Myers Squibb",
+   "kind": "GCC / Product",
+   "title": "Data Analyst II, Incentive Compensation",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Databricks",
+    "Python",
+    "SQL"
+   ],
+   "posted": "2026-11-30",
+   "apply": "https://builtin.com/job/data-analyst-ii-incentive-compensation/12160425",
+   "source": "https://builtin.com/job/data-analyst-ii-incentive-compensation/12160425",
+   "salary": "Not stated",
+   "note": "Reposted; mid level."
+  },
+  {
+   "id": "truveta-12522955",
+   "company": "Truveta",
+   "kind": "GCC / Product",
+   "title": "Senior Healthcare Data Integration Analyst",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "AWS",
+    "Azure",
+    "CCDA",
+    "Cerner",
+    "Cloverleaf"
+   ],
+   "posted": "2026-11-26",
+   "apply": "https://builtin.com/job/senior-healthcare-data-integration-analyst/12522955",
+   "source": "https://builtin.com/job/senior-healthcare-data-integration-analyst/12522955",
+   "salary": "Not stated",
+   "note": "Senior level."
+  },
+  {
+   "id": "sanofi-12504009",
+   "company": "Sanofi",
+   "kind": "GCC / Product",
+   "title": "Senior Analyst – Data & Process Management",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Alteryx",
+    "Databricks",
+    "Dataiku",
+    "AWS",
+    "Excel"
+   ],
+   "posted": "2026-11-26",
+   "apply": "https://builtin.com/job/senior-analyst-data-process-management/12504009",
+   "source": "https://builtin.com/job/senior-analyst-data-process-management/12504009",
+   "salary": "Not stated",
+   "note": "Senior level."
+  },
+  {
+   "id": "jpmorganchase-12863207",
+   "company": "JPMorganChase",
+   "kind": "GCC / Product",
+   "title": "Product Delivery Analyst",
+   "city": "Hyderabad",
+   "mode": "Hybrid",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Agile",
+    "Alteryx",
+    "JIRA",
+    "Pega",
+    "Python"
+   ],
+   "posted": "2026-12-04",
+   "apply": "https://builtin.com/job/product-delivery-analyst/12863207",
+   "source": "https://builtin.com/job/product-delivery-analyst/12863207",
+   "salary": "Not stated",
+   "note": "Senior level."
+  },
+  {
+   "id": "nasuni-12749734",
+   "company": "Nasuni",
+   "kind": "GCC / Product",
+   "title": "Senior Solutions Product Manager",
+   "city": "Hyderabad",
+   "mode": "Hybrid",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "AWS",
+    "Azure",
+    "GCP",
+    "NFS/SMB",
+    "REST APIs"
+   ],
+   "posted": "2026-12-02",
+   "apply": "https://builtin.com/job/senior-solutions-product-manager/12749734",
+   "source": "https://builtin.com/job/senior-solutions-product-manager/12749734",
+   "salary": "Not stated",
+   "note": "Senior level."
+  },
+  {
+   "id": "capco-12739776",
+   "company": "Capco",
+   "kind": "IT Services",
+   "title": "Business Analysis – Accounting Control BA",
+   "city": "Hyderabad",
+   "mode": "Hybrid",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Confluence",
+    "JIRA",
+    "Excel"
+   ],
+   "posted": "2026-12-02",
+   "apply": "https://builtin.com/job/business-analysis-accounting-control-ba/12739776",
+   "source": "https://builtin.com/job/business-analysis-accounting-control-ba/12739776",
+   "salary": "Not stated",
+   "note": "Mid level; remote or hybrid."
+  },
+  {
+   "id": "zapier-12754896",
+   "company": "Zapier",
+   "kind": "GCC / Product",
+   "title": "Sr. Backend Engineer",
+   "city": "Remote India",
+   "mode": "Remote",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Kubernetes",
+    "Helm",
+    "Argo CD",
+    "GitLab CI",
+    "Grafana"
+   ],
+   "posted": "2026-12-02",
+   "apply": "https://builtin.com/job/sr-backend-engineer/12754896",
+   "source": "https://builtin.com/job/sr-backend-engineer/12754896",
+   "salary": "Not stated",
+   "note": "Listed on Built In Hyderabad page as remote; senior level."
+  },
+  {
+   "id": "boomi-12743287",
+   "company": "Boomi",
+   "kind": "GCC / Product",
+   "title": "Senior Consultant, Cybersecurity Engineering & Operations",
+   "city": "Remote India",
+   "mode": "Remote",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "AWS",
+    "Azure",
+    "Cloud Security",
+    "CSPM",
+    "CI/CD"
+   ],
+   "posted": "2026-12-02",
+   "apply": "https://builtin.com/job/senior-consultant-cybersecurity-engineering-operations/12743287",
+   "source": "https://builtin.com/job/senior-consultant-cybersecurity-engineering-operations/12743287",
+   "salary": "Not stated",
+   "note": "Listed on Built In Hyderabad page as remote; senior level."
   }
  ]
 }
