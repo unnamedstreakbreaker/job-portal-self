@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "scope": "Big IT services + GCCs/product companies · Hyderabad, Visakhapatnam, Remote India · all levels",
  "not_covered": "TCS, Infosys, HCLTech, Cognizant, Capgemini, LTIMindtree, Tech Mahindra and IBM career portals could not be read automatically today, and news only showed their BPO/voice walk-ins (listed in the Govt & Walk-ins tab), not dated tech roles. Search those portals directly for now.",
  "jobs": [
@@ -1103,24 +1103,6 @@
    "posted": "2026-11-11",
    "apply": "https://www.amazon.jobs/en/jobs/10600827/software-dev-engineer-ii-finance-technology",
    "source": "https://jobs.anitab.org/companies/amazon-3-60ad394d-c673-4474-9694-344b0cae748f/jobs/99608159-software-dev-engineer-ii-finance-technology"
-  },
-  {
-   "id": "amzn-sde-business",
-   "company": "Amazon",
-   "kind": "GCC / Product",
-   "title": "Software Development Engineer, Amazon Business (B2B selling)",
-   "city": "Hyderabad",
-   "mode": "On-site",
-   "expMin": null,
-   "expMax": null,
-   "skills": [
-    "Distributed Systems",
-    "Backend",
-    "E-commerce"
-   ],
-   "posted": "2026-11-04",
-   "apply": "",
-   "source": "https://www.choppingblock.ai/jobs/software-dev-engineer-ii-amazon-business-at-amazon"
   },
   {
    "id": "snow-se-nov16",
