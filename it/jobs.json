@@ -26600,6 +26600,43 @@
    ],
    "apply": "https://jobs.ashbyhq.com/outmarket/10a2487a-1594-4400-8404-9ad2e96eb253",
    "source": "Outmarket AI Ashby careers"
+  },
+  {
+   "id": "turing-llm-s2-annotator-cua",
+   "company": "Turing",
+   "kind": "Startup / SME",
+   "type": "Freelance",
+   "walkin": false,
+   "title": "LLM S2 Annotator (CUA Trajectory Specialist)",
+   "city": "Remote India",
+   "state": "",
+   "district": "",
+   "alsoCities": [],
+   "mode": "Remote",
+   "expMin": 2,
+   "expMax": 5,
+   "skills": [
+    "Python",
+    "Bash",
+    "Linux",
+    "APIs",
+    "Browser automation",
+    "LLM agents"
+   ],
+   "qualification": "",
+   "eligibility": "Min 20 hrs/week (4 hrs/day) with 4-hour PST overlap; 5-week contract",
+   "posted": "",
+   "applyBy": "",
+   "salary": "",
+   "apply": "https://work.turing.com/r/oN4F_fbeyK",
+   "source": "Turing jobs portal",
+   "established": true,
+   "official": true,
+   "corroborated": false,
+   "hrEmail": "",
+   "hrPhone": "",
+   "redFlags": [],
+   "note": "Contractor role (no medical/paid leave) despite 'full-time' header; pay not published; ~5-week contract. Live as of 20 Dec 2026."
   }
  ],
  "ap_districts": [
