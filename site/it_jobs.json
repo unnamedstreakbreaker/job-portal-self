@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "scope": "Big IT services + GCCs/product companies · Hyderabad, Visakhapatnam, Remote India · all levels",
  "not_covered": "TCS, Infosys, HCLTech, Cognizant, Capgemini, LTIMindtree, Tech Mahindra and IBM career portals could not be read automatically today, and news only showed their BPO/voice walk-ins (listed in the Govt & Walk-ins tab), not dated tech roles. Search those portals directly for now.",
  "jobs": [
@@ -4151,26 +4151,6 @@
    "note": "Built In lists as senior level."
   },
   {
-   "id": "newrelic-sem-db-observability-hyd-11601322",
-   "company": "New Relic",
-   "kind": "GCC / Product",
-   "title": "Software Engineer Manager (Database Observability)",
-   "city": "Hyderabad",
-   "mode": "On-site",
-   "expMin": null,
-   "expMax": null,
-   "skills": [
-    "Databases",
-    "Observability",
-    "Engineering management"
-   ],
-   "posted": "2026-11-05",
-   "apply": "https://builtin.com/job/software-engineer-manager-database-observability/11601322",
-   "source": "https://builtin.com/job/software-engineer-manager-database-observability/11601322",
-   "salary": "Not stated",
-   "note": "Reposted listing; Built In lists as expert/leader level."
-  },
-  {
    "id": "optum-assoc-devops-hyd-2400280",
    "company": "Optum",
    "kind": "GCC / Product",
@@ -5902,6 +5882,50 @@
    "source": "https://builtin.com/job/director-software-engineering/12417007",
    "salary": "Not stated",
    "note": "Reposted listing. Posted date estimated from listing age."
+  },
+  {
+   "id": "ca-capgemini-software-engineer-offcampus-2026-12-20",
+   "company": "Capgemini",
+   "kind": "IT Services",
+   "title": "Software Engineer – Off-Campus Drive (2026/2027 batch)",
+   "city": "Hyderabad",
+   "mode": "Onsite",
+   "expMin": 0,
+   "expMax": 0,
+   "skills": [
+    "Java",
+    "Python",
+    "SQL",
+    "Programming fundamentals"
+   ],
+   "posted": "2026-12-20",
+   "apply": "https://app.joinsuperset.com/join/#/signup/student?jp=02a94f8a-efd5-4c7a-8170-241fcefd3a81",
+   "source": "https://www.jobscoupe.com/capgemini-off-campus-drive-2026-software-engineer/",
+   "salary": "Not stated",
+   "note": "Pan-India fresher drive (B.E/B.Tech/M.E/M.Tech/MCA/M.Sc CS-IT); location allotted by company, Hyderabad is one of its centres. Apply by 26-12-2026. Aggregator listing — confirm on Capgemini careers."
+  },
+  {
+   "id": "ca-qualcomm-dsp-systems-engineer-446722206529",
+   "company": "Qualcomm",
+   "kind": "GCC / Product",
+   "title": "DSP Systems Engineer (Job ID 446722206529)",
+   "city": "Hyderabad",
+   "mode": "Onsite",
+   "expMin": 0,
+   "expMax": 5,
+   "skills": [
+    "C",
+    "C++",
+    "Python",
+    "Embedded",
+    "DSP",
+    "Computer vision"
+   ],
+   "posted": "2026-11-26",
+   "apply": "https://careers.qualcomm.com/careers/job/446722206529",
+   "source": "https://offcampusjobs4u.com/qualcomm-recruitment-2026-dsp-systems-engineer/",
+   "salary": "Not stated",
+   "note": "Bachelor’s in CS/ECE/Engineering; 72% or GPA 3.0+. Posting date from aggregator table — check the official page is still live."
   }
  ]
 }
