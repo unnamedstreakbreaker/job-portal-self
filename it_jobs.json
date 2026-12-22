@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "scope": "Big IT services + GCCs/product companies · Hyderabad, Visakhapatnam, Remote India · all levels",
  "not_covered": "TCS, Infosys, HCLTech, Cognizant, Capgemini, LTIMindtree, Tech Mahindra and IBM career portals could not be read automatically today, and news only showed their BPO/voice walk-ins (listed in the Govt & Walk-ins tab), not dated tech roles. Search those portals directly for now.",
  "jobs": [
@@ -1374,27 +1374,6 @@
    "note": "Also open for Noida."
   },
   {
-   "id": "amzn-sde3-cs",
-   "company": "Amazon",
-   "kind": "GCC / Product",
-   "title": "SDE III, Associate Experience, Amazon Customer Service",
-   "city": "Hyderabad",
-   "mode": "On-site",
-   "expMin": null,
-   "expMax": null,
-   "skills": [
-    "GenAI",
-    "Machine Learning",
-    "Chatbots",
-    "TDD",
-    "Continuous Deployment",
-    "Distributed Systems"
-   ],
-   "posted": "2026-11-06",
-   "apply": "https://www.amazon.jobs/en/jobs/10580411/software-development-engineer-iii-associate-experience-amazon-customer-service",
-   "source": "https://jobs.anitab.org/companies/amazon-3-60ad394d-c673-4474-9694-344b0cae748f/jobs/99216166-software-development-engineer-iii-associate-experience-amazon-customer-service"
-  },
-  {
    "id": "amzn-sde2-fintech",
    "company": "Amazon",
    "kind": "GCC / Product",
@@ -1455,25 +1434,6 @@
    "source": "https://www.bayt.com/en/india/jobs/sr-software-engineer-75386112/"
   },
   {
-   "id": "snow-crm-sse",
-   "company": "ServiceNow",
-   "kind": "GCC / Product",
-   "title": "Sr Software Engineer – CRM Self-service & Customer Service",
-   "city": "Hyderabad",
-   "mode": "On-site",
-   "expMin": 5,
-   "expMax": null,
-   "skills": [
-    "Java",
-    "JavaScript",
-    "TypeScript",
-    "React"
-   ],
-   "posted": "",
-   "apply": "",
-   "source": "https://4dayweek.io/job/sr-software-engineer-at-servicenow-15a5e504"
-  },
-  {
    "id": "wipro-ai-lead",
    "company": "Wipro",
    "kind": "IT Services",
@@ -1508,43 +1468,6 @@
    "note": "Skills not published in the listing."
   },
   {
-   "id": "wipro-devops-terraform",
-   "company": "Wipro",
-   "kind": "IT Services",
-   "title": "DevOps Engineer – Terraform (Band B3)",
-   "city": "Hyderabad",
-   "mode": "On-site",
-   "expMin": 6,
-   "expMax": 10,
-   "skills": [
-    "DevOps",
-    "Terraform",
-    "Automation",
-    "API Integration",
-    "AI"
-   ],
-   "posted": "",
-   "apply": "https://careers.wipro.com/job/Devops-Terraform/193651-en_US/",
-   "source": "https://careers.wipro.com/job/Devops-Terraform/193651-en_US/",
-   "note": "Also Pune / Bangalore."
-  },
-  {
-   "id": "acn-python",
-   "company": "Accenture",
-   "kind": "IT Services",
-   "title": "Custom Software Engineer – Python",
-   "city": "Hyderabad",
-   "mode": "On-site",
-   "expMin": 5,
-   "expMax": null,
-   "skills": [
-    "Python"
-   ],
-   "posted": "",
-   "apply": "https://www.accenture.com/in-en/careers",
-   "source": "https://refresh.cv/jobs/accenture/14c36e7c-9de3-4444-9776-ddc356fba719?lang=ko"
-  },
-  {
    "id": "dlt-tech-controls",
    "company": "Deloitte USI",
    "kind": "GCC / Product",
@@ -1564,43 +1487,6 @@
    "apply": "https://usijobs.deloitte.com",
    "source": "https://beincareer.com/?p=9606",
    "note": "B.E/B.Tech or MBA; 2–11 PM shift. Also Bengaluru."
-  },
-  {
-   "id": "dlt-python-genai",
-   "company": "Deloitte USI",
-   "kind": "GCC / Product",
-   "title": "Python Gen AI Engineer – Assistant Manager",
-   "city": "Hyderabad",
-   "mode": "On-site",
-   "expMin": null,
-   "expMax": null,
-   "skills": [
-    "Python",
-    "GenAI",
-    "LLM"
-   ],
-   "posted": "",
-   "apply": "https://usijobs.deloitte.com",
-   "source": "https://usijobs.deloitte.com/careersUSI/SearchJobs/java"
-  },
-  {
-   "id": "dlt-frontend",
-   "company": "Deloitte USI",
-   "kind": "GCC / Product",
-   "title": "Senior Analyst – AI Strategic Growth Market Front-end Developer",
-   "city": "Hyderabad",
-   "mode": "On-site",
-   "expMin": null,
-   "expMax": null,
-   "skills": [
-    "Frontend",
-    "JavaScript",
-    "React"
-   ],
-   "posted": "",
-   "apply": "https://usijobs.deloitte.com",
-   "source": "https://usijobs.deloitte.com/careersUSI/SearchJobs/java",
-   "note": "Exact framework not shown in listing."
   },
   {
    "id": "qcom-hw-2027",
@@ -1795,23 +1681,6 @@
    "posted": "2026-11-19",
    "apply": "",
    "source": "https://remotive.com/remote/jobs/software-development/software-engineer-4363609"
-  },
-  {
-   "id": "sophos-remote",
-   "company": "Sophos",
-   "kind": "GCC / Product",
-   "title": "Senior Software Engineer (Fullstack)",
-   "city": "Remote India",
-   "mode": "Remote",
-   "expMin": 5,
-   "expMax": null,
-   "skills": [
-    "Full Stack",
-    "Security"
-   ],
-   "posted": "",
-   "apply": "https://jobs.lever.co/sophos/a6430b86-1264-481e-87b9-7a03471fb391",
-   "source": "https://jobs.lever.co/sophos/a6430b86-1264-481e-87b9-7a03471fb391"
   },
   {
    "id": "roche-fs-agentic",
