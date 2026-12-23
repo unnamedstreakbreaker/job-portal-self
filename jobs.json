@@ -22,7 +22,8 @@
    "website": "https://psc.ap.gov.in",
    "source": "https://news.kollegeapply.com/news/appsc-group-2-last-date-extended-to-december-21",
    "note": "Detailed notification raised posts from 686 to 720. Last date extended again (announced 11 Dec) to 21 Dec 2026, 11:59 PM; APPSC says no further extension. Fee ₹330 (₹250 processing + ₹80 exam; exam fee exempt for SC/ST/BC/PwBD/Ex-servicemen/white card holders).",
-   "added": "2026-11-20"
+   "added": "2026-11-20",
+   "experience": ""
   },
   {
    "id": "tg-univ-asst-prof-2026",
@@ -44,7 +45,8 @@
    "website": "https://tgche.ac.in",
    "source": "https://www.adda247.com/teaching-jobs-exam/telangana-assistant-professor-notification-2026/",
    "note": "Dates are from pre-notification reports; confirm on 1 Dec.",
-   "added": "2026-11-20"
+   "added": "2026-11-20",
+   "experience": ""
   },
   {
    "id": "texmin-jmd-2026",
@@ -65,7 +67,8 @@
    "apply": "See texmin.gov.in",
    "website": "https://texmin.gov.in",
    "source": "https://dmc-education.com/2026/11/10/govt-jobs-2026-5046-vacancies-out-northern-railway-afms-aiims-bhopal-apply-now/",
-   "added": "2026-11-20"
+   "added": "2026-11-20",
+   "experience": ""
   },
   {
    "id": "hums-ar-exec-hyd-nov26",
@@ -7861,7 +7864,8 @@
    "website": "https://www.genpact.com/careers",
    "source": "https://www.jobscoupe.com/genpact-walk-in-drive-2026-customer-service-23-dec/",
    "note": "Listed on a job blog with inconsistent eligibility text — confirm before attending.",
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "experience": ""
   },
   {
    "id": "wipro-email-chat-manikonda-2026-12",
@@ -7883,7 +7887,8 @@
    "website": "https://careers.wipro.com",
    "source": "https://www.jobscoupe.com/wipro-walk-in-drive-2026-email-chat-support/",
    "note": "Listed on a job blog — confirm before attending.",
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "experience": ""
   },
   {
    "id": "capita-ecom-pm-pune-2026-12-23",
@@ -7905,7 +7910,8 @@
    "website": "https://www.capita.com/careers",
    "source": "https://www.jobscoupe.com/capita-walk-in-drive-2026-ecommerce-product-management/",
    "note": "Listed on a job blog — confirm before attending.",
-   "added": "2026-12-23"
+   "added": "2026-12-23",
+   "experience": ""
   },
   {
    "id": "hcltech-cs-virtual-noida-2026-12-23",
@@ -7927,6 +7933,76 @@
    "website": "https://www.hcltech.com/careers",
    "source": "https://www.jobscoupe.com/hcltech-virtual-drive-2026-customer-service-3/",
    "note": "Listed on a job blog with conflicting eligibility text — confirm before attending.",
+   "added": "2026-12-23",
+   "experience": ""
+  },
+  {
+   "id": "nirdpr-project-scientist-31-2026",
+   "title": "NIRDPR – Project Scientist B, C & D (GIS, Remote Sensing, Web, Systems, Mobile), 21 posts (Advt 31/2026)",
+   "org": "National Institute of Rural Development and Panchayati Raj (NIRDPR)",
+   "sector": "Govt",
+   "region": "Telangana",
+   "location": "Rajendranagar, Hyderabad (deployed at NRSC)",
+   "posts": "21 (Scientist B 10, C 10, D 1)",
+   "roles": "Project Scientist B/C/D – GIS Analysis, RS-based Analysis, Web Applications, Systems & Networks, Mobile Application",
+   "qualification": "M.Sc./M.Tech Geo-Informatics/Geomatics/Remote Sensing/Geography, or M.Sc. Agri/Forestry/Env. Sci., or B.E./B.Tech/M.Sc. CSE/IT/ECE/Geoinformatics (60% marks, by stream)",
+   "experience": "Level B: none; Level C: 3 years; Level D: 7 years",
+   "age": "Max 35 (B), 40 (C), 45 (D) as on notification date",
+   "fee": "₹300 + taxes (Gen/OBC/EWS); SC/ST/PwD nil",
+   "salary": "₹56,000 (B) / ₹67,000 (C) / ₹78,000 (D) + HRA per month; 2-year contract",
+   "start": "2026-12-02",
+   "end": "2027-01-01",
+   "selection": "Shortlisting; written test and/or interview at NIRDPR Hyderabad",
+   "apply": "Online at career.nirdpr.in",
+   "website": "http://nirdpr.org.in",
+   "source": "https://govtjobsalert.in/nirdpr-project-scientist-recruitment-2026/",
+   "note": "Details from a job portal summary; start date not stated in summary (placeholder ~early Dec) — check the official advertisement on nirdpr.org.in.",
+   "added": "2026-12-23"
+  },
+  {
+   "id": "ttd-catering-officer-01-apt-2026",
+   "title": "TTD – Catering Officer, Deputy & Assistant Catering Officer (10 posts, Advt 01/APT/2026)",
+   "org": "Tirumala Tirupati Devasthanams (TTD)",
+   "sector": "Govt",
+   "region": "Andhra Pradesh",
+   "location": "Tirupati, Andhra Pradesh",
+   "posts": "10 (Catering Officer 1, Deputy 2, Assistant 7)",
+   "roles": "Catering Officer, Deputy Catering Officer, Assistant Catering Officer (contract)",
+   "qualification": "Graduate in relevant subjects (see notification)",
+   "experience": "As per notification",
+   "age": "18–42 years as on 01-01-2026 (relaxation as per rules)",
+   "fee": "₹1000/₹800/₹750 (OC) by post; ₹750/₹600/₹500 for SC/ST/BC/EWS/PwD",
+   "salary": "₹50,000 – ₹1,00,000 per month (contract)",
+   "start": "2026-12-09",
+   "end": "2026-12-30",
+   "selection": "Computer Based Test, then interview",
+   "apply": "Online via tirumala.org (till 6:00 PM on 30-12-2026)",
+   "website": "https://www.tirumala.org",
+   "source": "https://jobalertshub.com/ttd-catering-officer-posts/",
+   "note": "Listed on a job alert site — confirm the notification and application link on tirumala.org before applying.",
+   "added": "2026-12-23"
+  },
+  {
+   "id": "esic-imo-gr2-871-cmse2025",
+   "title": "ESIC – Insurance Medical Officer Grade II, 871 posts (from UPSC CMSE 2025 reserve list)",
+   "org": "Employees' State Insurance Corporation (ESIC)",
+   "sector": "Govt",
+   "region": "All India",
+   "location": "ESIC hospitals & dispensaries across India",
+   "posts": "871 (UR 438, OBC 143, SC 129, ST 87, EWS 74)",
+   "roles": "Insurance Medical Officer Grade II",
+   "qualification": "MBBS (recognised); only candidates on UPSC Pratibha Setu list for CMSE 2025",
+   "experience": "Not required (internship to be completed before appointment)",
+   "age": "Up to 35 years as on 01-08-2025 (relaxation as per rules)",
+   "fee": "Not stated in summary",
+   "salary": "Level 10: ₹56,100 – ₹1,77,500 + NPA and allowances",
+   "start": "2026-12-03",
+   "end": "2027-02-01",
+   "selection": "Merit on CMSE 2025 marks, document verification, medical fitness",
+   "apply": "Offline by Speed Post to Joint Director (Recruitment), ESI Corporation, Panchdeep Bhawan, CIG Marg, New Delhi-110002 (remote areas till 08-02-2027)",
+   "website": "https://esic.gov.in/recruitments",
+   "source": "https://www.sarkarijobs.com/esic-imo-recruitment-2026-871-posts/",
+   "note": "Only for CMSE 2025 reserve-list candidates. Summary flags inconsistencies (CMSE 2025 vs 2026 in PDF) — check with ESIC (jd-rectt@esic.gov.in).",
    "added": "2026-12-23"
   }
  ]
