@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "scope": "Big IT services + GCCs/product companies · Hyderabad, Visakhapatnam, Remote India · all levels",
  "not_covered": "TCS, Infosys, HCLTech, Cognizant, Capgemini, LTIMindtree, Tech Mahindra and IBM career portals could not be read automatically today, and news only showed their BPO/voice walk-ins (listed in the Govt & Walk-ins tab), not dated tech roles. Search those portals directly for now.",
  "jobs": [
@@ -6359,6 +6359,176 @@
    "source": "https://builtin.com/job/software-engineer-2/12604970",
    "salary": "Not stated",
    "note": "Aggregator listing; confirm on careers.microsoft.com."
+  },
+  {
+   "id": "ca-byteridge-sde-fresher",
+   "company": "Byteridge Software",
+   "kind": "IT Services",
+   "title": "Software Development Engineer – Freshers (2026 batch)",
+   "city": "Hyderabad",
+   "mode": "Hybrid",
+   "expMin": 0,
+   "expMax": 0,
+   "skills": [
+    "DSA",
+    "OOP",
+    "SQL",
+    "Git",
+    "REST API",
+    "React/Angular",
+    ".NET",
+    "Node.js",
+    "Java Spring Boot",
+    "Python"
+   ],
+   "posted": "2026-12-23",
+   "apply": "https://byteridge.turbohire.co/job/publicjobs/277127ec-ac67-4804-b5e3-7e8d31cea8ed",
+   "source": "https://careersat.tech/jobs/byteridge-software-software-development-engineer-freshers",
+   "salary": "Not stated",
+   "note": "Aggregator listing; confirm on the company careers site."
+  },
+  {
+   "id": "ca-carrier-tech-specialist",
+   "company": "Carrier",
+   "kind": "GCC / Product",
+   "title": "Technical Specialist (Embedded Linux)",
+   "city": "Hyderabad",
+   "mode": "Hybrid",
+   "expMin": 0,
+   "expMax": 2,
+   "skills": [
+    "C/C++",
+    "Python",
+    "Shell",
+    "Embedded Linux",
+    "Yocto",
+    "U-Boot",
+    "Device tree",
+    "Docker",
+    "Kubernetes",
+    "AWS"
+   ],
+   "posted": "2026-12-22",
+   "apply": "https://carrier.wd5.myworkdayjobs.com/jobs/job/IND2854-Survey-No-64-Serilingampally-Mandal-Hyderabad-TS-500081-India/Technical-Specialist_30224362",
+   "source": "https://careersat.tech/jobs/carrier-technical-specialist",
+   "salary": "Not stated",
+   "note": "Aggregator listing (2024–26 batches; years of experience not stated); confirm on Carrier's careers site."
+  },
+  {
+   "id": "ca-tr-tse-sql",
+   "company": "Thomson Reuters",
+   "kind": "GCC / Product",
+   "title": "Technical Support Engineer – SQL",
+   "city": "Hyderabad",
+   "mode": "Hybrid",
+   "expMin": 1,
+   "expMax": 3,
+   "skills": [
+    "SQL",
+    "Relational databases",
+    "Troubleshooting",
+    "Web applications",
+    "Customer support"
+   ],
+   "posted": "2026-12-22",
+   "apply": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/India-Hyderabad-Telangana/Technical-Support-Engineer---SQL_JREQ206615",
+   "source": "https://careersat.tech/jobs/thomson-reuters-technical-support-engineer-sql",
+   "salary": "Not stated",
+   "note": "Aggregator listing; confirm on the company careers site."
+  },
+  {
+   "id": "ca-phenom-pde1-fullstack",
+   "company": "Phenom",
+   "kind": "GCC / Product",
+   "title": "Product Development Engineer I (Fullstack)",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": 1,
+   "expMax": 6,
+   "skills": [
+    "Java",
+    "Spring Boot",
+    "ReactJS",
+    "PostgreSQL",
+    "Microservices",
+    "DSA",
+    "Design patterns"
+   ],
+   "posted": "2026-12-21",
+   "apply": "https://careers.phenom.com/global/en/job/P-104905/Product-Development-Engineer-I-Fullstack",
+   "source": "https://careersat.tech/jobs/phenom-product-development-engineer-i-fullstack",
+   "salary": "Not stated",
+   "note": "Aggregator listing; confirm on the company careers site."
+  },
+  {
+   "id": "ca-blackbaud-onboarding-ai",
+   "company": "Blackbaud",
+   "kind": "GCC / Product",
+   "title": "Customer Onboarding AI Specialist",
+   "city": "Hyderabad",
+   "mode": "Hybrid",
+   "expMin": 2,
+   "expMax": 6,
+   "skills": [
+    "Customer onboarding",
+    "SaaS customer success",
+    "CRM data",
+    "Data quality",
+    "Training"
+   ],
+   "posted": "2026-12-21",
+   "apply": "https://blackbaud.wd1.myworkdayjobs.com/externalcareers/job/Hyderabad---India-Skyview/Customer-Onboarding-AI-Specialist_R0014561",
+   "source": "https://careersat.tech/jobs/blackbaud-india-customer-onboarding-ai-specialist",
+   "salary": "Not stated",
+   "note": "Aggregator listing (header says 2–6 yrs, body 2–3+ yrs); confirm on the company careers site."
+  },
+  {
+   "id": "ca-thermo-ste1",
+   "company": "Thermo Fisher Scientific",
+   "kind": "GCC / Product",
+   "title": "Software Test Engineer I",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": 0,
+   "expMax": 1,
+   "skills": [
+    "Software testing",
+    "Python/Java/JavaScript",
+    "Selenium",
+    "JUnit",
+    "JIRA",
+    "TestRail",
+    "CI/CD"
+   ],
+   "posted": "2026-12-21",
+   "apply": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Hyderabad-India/Software-Test-Engineer-I_R-01379612",
+   "source": "https://careersat.tech/jobs/thermo-fisher-scientific-software-test-engineer-i",
+   "salary": "Not stated",
+   "note": "Aggregator listing; confirm on the company careers site."
+  },
+  {
+   "id": "jf-microsoft-se-15dec",
+   "company": "Microsoft",
+   "kind": "GCC / Product",
+   "title": "Software Engineer (C++/C#, Azure, ML/NLP, search)",
+   "city": "Hyderabad",
+   "mode": "Hybrid",
+   "expMin": 2,
+   "expMax": null,
+   "skills": [
+    "C++",
+    "C#",
+    "Azure",
+    "Machine Learning",
+    "NLP",
+    "Big Data",
+    "Search"
+   ],
+   "posted": "2026-12-15",
+   "apply": "https://careers.microsoft.com/v2/global/en/locations/hyderabad.html",
+   "source": "https://jobfound.org/job/microsoft-is-hiring-for-software-engineer-hyderabad-telangana-hybrid-india-15-december-2026",
+   "salary": "18–24 LPA (as listed by aggregator)",
+   "note": "Aggregator listing; salary is the aggregator's figure — find the role on Microsoft Careers before applying."
   }
  ]
 }
