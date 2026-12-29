@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "scope": "Big IT services + GCCs/product companies · Hyderabad, Visakhapatnam, Remote India · all levels",
  "not_covered": "TCS, Infosys, HCLTech, Cognizant, Capgemini, LTIMindtree, Tech Mahindra and IBM career portals could not be read automatically today, and news only showed their BPO/voice walk-ins (listed in the Govt & Walk-ins tab), not dated tech roles. Search those portals directly for now.",
  "jobs": [
@@ -4134,63 +4134,6 @@
    "source": "https://builtin.com/job/software-engineer-iii-java-kafka-aws-bigdata-spark-flink/11906418",
    "salary": "Not stated",
    "note": "Reposted listing; Built In lists as mid level."
-  },
-  {
-   "id": "jpmc-se3-java-fullstack-react-hyd-12215220",
-   "company": "JPMorganChase",
-   "kind": "GCC / Product",
-   "title": "Software Engineer III – Java Fullstack, React, AWS, Microservices",
-   "city": "Hyderabad",
-   "mode": "Hybrid",
-   "expMin": null,
-   "expMax": null,
-   "skills": [
-    "Java",
-    "React",
-    "AWS",
-    "Microservices"
-   ],
-   "posted": "2026-11-13",
-   "apply": "https://builtin.com/job/software-engineer-iii-java-fullstack-react-aws-microservices/12215220",
-   "source": "https://builtin.com/job/software-engineer-iii-java-fullstack-react-aws-microservices/12215220",
-   "salary": "Not stated",
-   "note": "Built In lists as senior level."
-  },
-  {
-   "id": "micron-se-it-enterprise-apps-hyd-12123439",
-   "company": "Micron Technology",
-   "kind": "GCC / Product",
-   "title": "Software Engineer – IT Enterprise Applications",
-   "city": "Hyderabad",
-   "mode": "On-site",
-   "expMin": null,
-   "expMax": null,
-   "skills": [
-    "Enterprise applications"
-   ],
-   "posted": "2026-11-13",
-   "apply": "https://builtin.com/job/software-engineer-it-enterprise-applications/12123439",
-   "source": "https://builtin.com/job/software-engineer-it-enterprise-applications/12123439",
-   "salary": "Not stated",
-   "note": "Reposted listing; Built In lists as mid level."
-  },
-  {
-   "id": "jpmc-se3-hyd-12213219",
-   "company": "JPMorganChase",
-   "kind": "GCC / Product",
-   "title": "Software Engineer III",
-   "city": "Hyderabad",
-   "mode": "Hybrid",
-   "expMin": null,
-   "expMax": null,
-   "skills": [
-    "Software engineering"
-   ],
-   "posted": "2026-11-13",
-   "apply": "https://builtin.com/job/software-engineer-iii/12213219",
-   "source": "https://builtin.com/job/software-engineer-iii/12213219",
-   "salary": "Not stated",
-   "note": "Built In lists as mid level."
   },
   {
    "id": "optum-assoc-devops-hyd-2400280",
