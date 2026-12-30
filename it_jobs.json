@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "scope": "Big IT services + GCCs/product companies · Hyderabad, Visakhapatnam, Remote India · all levels",
  "not_covered": "TCS, Infosys, HCLTech, Cognizant, Capgemini, LTIMindtree, Tech Mahindra and IBM career portals could not be read automatically today, and news only showed their BPO/voice walk-ins (listed in the Govt & Walk-ins tab), not dated tech roles. Search those portals directly for now.",
  "jobs": [
@@ -1421,117 +1421,6 @@
    "note": "B.E/B.Tech or MBA; 2–11 PM shift. Also Bengaluru."
   },
   {
-   "id": "sails-java",
-   "company": "Sails Software",
-   "kind": "IT Services",
-   "title": "Java Developer – Walk-in Carnival (Mondays)",
-   "city": "Visakhapatnam",
-   "mode": "On-site",
-   "expMin": 5,
-   "expMax": null,
-   "skills": [
-    "Java",
-    "Spring Boot",
-    "Microservices",
-    "AWS",
-    "GCP"
-   ],
-   "posted": "2026-11-14",
-   "apply": "",
-   "source": "https://usemimi.com/jobs/senior-software-developer-and-software-development-engineer-in-test-sdet-at-sails-software-solutions-mnl6bhme",
-   "note": "Venue: Plot 12, Eshwar Sai Enclave, 80 Feet Rd, Madhurawada, Vizag. Confirm dates with the company."
-  },
-  {
-   "id": "sails-java-fs",
-   "company": "Sails Software",
-   "kind": "IT Services",
-   "title": "Java Full Stack Developer – Walk-in Carnival (Mondays)",
-   "city": "Visakhapatnam",
-   "mode": "On-site",
-   "expMin": 5,
-   "expMax": null,
-   "skills": [
-    "Java",
-    "Angular",
-    "Spring Boot",
-    "Microservices",
-    "AWS",
-    "GCP"
-   ],
-   "posted": "2026-11-14",
-   "apply": "",
-   "source": "https://usemimi.com/jobs/senior-software-developer-and-software-development-engineer-in-test-sdet-at-sails-software-solutions-mnl6bhme",
-   "note": "Madhurawada, Vizag. Confirm dates with the company."
-  },
-  {
-   "id": "sails-dotnet",
-   "company": "Sails Software",
-   "kind": "IT Services",
-   "title": ".NET Developer – Walk-in Carnival (Wednesdays)",
-   "city": "Visakhapatnam",
-   "mode": "On-site",
-   "expMin": 5,
-   "expMax": null,
-   "skills": [
-    ".NET Core",
-    "C#",
-    "MVC",
-    "SQL",
-    "AWS",
-    "GCP"
-   ],
-   "posted": "2026-11-14",
-   "apply": "",
-   "source": "https://usemimi.com/jobs/senior-software-developer-and-software-development-engineer-in-test-sdet-at-sails-software-solutions-mnl6bhme",
-   "note": "Madhurawada, Vizag. Confirm dates with the company."
-  },
-  {
-   "id": "sails-php",
-   "company": "Sails Software",
-   "kind": "IT Services",
-   "title": "PHP / Laravel Developer – Walk-in Carnival (Thursdays)",
-   "city": "Visakhapatnam",
-   "mode": "On-site",
-   "expMin": 5,
-   "expMax": null,
-   "skills": [
-    "PHP",
-    "Laravel",
-    "Microservices",
-    "AWS",
-    "SQL"
-   ],
-   "posted": "2026-11-14",
-   "apply": "",
-   "source": "https://usemimi.com/jobs/senior-software-developer-and-software-development-engineer-in-test-sdet-at-sails-software-solutions-mnl6bhme",
-   "note": "Madhurawada, Vizag. Confirm dates with the company."
-  },
-  {
-   "id": "sails-sdet",
-   "company": "Sails Software",
-   "kind": "IT Services",
-   "title": "SDET – Walk-in Carnival (Tuesdays)",
-   "city": "Visakhapatnam",
-   "mode": "On-site",
-   "expMin": 5,
-   "expMax": null,
-   "skills": [
-    "Playwright",
-    "Selenium",
-    "Python",
-    "Java",
-    "C#",
-    "API Testing",
-    "CI/CD",
-    "AWS",
-    "GCP"
-   ],
-   "posted": "2026-11-14",
-   "apply": "",
-   "source": "https://usemimi.com/jobs/senior-software-developer-and-software-development-engineer-in-test-sdet-at-sails-software-solutions-mnl6bhme",
-   "note": "Madhurawada, Vizag. Confirm dates with the company."
-  },
-  {
    "id": "kavia-remote",
    "company": "KAVIA AI",
    "kind": "GCC / Product",
@@ -2170,27 +2059,6 @@
    "posted": "2026-11-16",
    "apply": "https://jobs.smartrecruiters.com/ServiceNow/744000161804448-senior-software-aiml-engineer?oga=true",
    "source": "https://careers.servicenow.com/jobs/744000161804448/senior-software-aiml-engineer/"
-  },
-  {
-   "id": "gev-se-hyd-nov14",
-   "company": "GE Vernova",
-   "kind": "GCC / Product",
-   "title": "Software Engineer (Power Systems)",
-   "city": "Hyderabad",
-   "mode": "Not stated",
-   "expMin": 2,
-   "expMax": 5,
-   "skills": [
-    "C++",
-    "Power Systems",
-    "Transmission & Distribution",
-    "Databases",
-    "Software Design",
-    "Testing"
-   ],
-   "posted": "2026-11-14",
-   "apply": "https://jobfound.org/job/ge-vernova-is-hiring-for-software-engineer-hyderabad-india-14-november-2026",
-   "source": "https://jobfound.org/job/ge-vernova-is-hiring-for-software-engineer-hyderabad-india-14-november-2026"
   },
   {
    "id": "snow-staff-se-jb0076468",
@@ -3357,30 +3225,6 @@
    "posted": "2026-12-01",
    "apply": "https://careers.spglobal.com/jobs/332982?lang=en-us",
    "source": "https://jobalertshub.com/sp-global-hyderabad-senior-software-developer-posts-apply-now/"
-  },
-  {
-   "id": "genpact-jr10035105-sr-data-eng",
-   "company": "Genpact",
-   "kind": "IT Services",
-   "title": "Senior Data Engineer (JR10035105)",
-   "city": "Hyderabad",
-   "mode": "Not stated",
-   "expMin": null,
-   "expMax": null,
-   "skills": [
-    "Apache Kafka",
-    "Apache Spark",
-    "Databricks",
-    "Snowflake",
-    "Python",
-    "Docker",
-    "Kubernetes",
-    "ETL",
-    "Data Warehousing"
-   ],
-   "posted": "2026-11-14",
-   "apply": "https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Sr-Data-Engineer-4B_JR10035105?q=india",
-   "source": "https://jobalertshub.com/genpact-hyderabad-senior-data-engineer-posts/"
   },
   {
    "id": "accenture-cse-workday-absence-hyd-dec02",
@@ -6591,6 +6435,302 @@
    "source": "https://careersat.tech/jobs/yash-technologies-associate-consultant-noc-job",
    "salary": "Not stated",
    "note": "Also Bengaluru/Pune. Apply by 30 Dec 2026 per listing."
+  },
+  {
+   "id": "ca-abcfitness-jr-bi",
+   "company": "ABC Fitness Solutions India",
+   "kind": "GCC / Product",
+   "title": "Junior BI Developer",
+   "city": "Hyderabad",
+   "mode": "Hybrid",
+   "expMin": 0,
+   "expMax": 1,
+   "skills": [
+    "SQL",
+    "Power BI",
+    "SSRS",
+    "DAX",
+    "Power Query",
+    "Data Modelling",
+    "Git"
+   ],
+   "posted": "2026-12-28",
+   "apply": "https://abcfinancial.wd5.myworkdayjobs.com/ABCFinancialServices/job/Hyderabad-Office-India/Junior-BI-Developer_REQ-1713",
+   "source": "https://careersat.tech/jobs/abc-fitness-solutions-india-junior-bi-developer",
+   "salary": "Not stated",
+   "note": "Aggregator listing; confirm on the company careers site."
+  },
+  {
+   "id": "ca-abcfitness-jr-ai-2",
+   "company": "ABC Fitness Solutions India",
+   "kind": "GCC / Product",
+   "title": "Junior AI Engineer-2",
+   "city": "Remote India",
+   "mode": "Remote",
+   "expMin": 0,
+   "expMax": 2,
+   "skills": [
+    "AI"
+   ],
+   "posted": "2026-12-17",
+   "apply": "https://careersat.tech/jobs/abc-fitness-solutions-india-junior-ai-engineer-2",
+   "source": "https://careersat.tech/jobs/batch/2026",
+   "salary": "Not stated",
+   "note": "Aggregator list page; open the listing for full skills and eligibility, and confirm on the company careers site."
+  },
+  {
+   "id": "ca-tessolve-ste-c-linux",
+   "company": "Tessolve Semiconductor",
+   "kind": "IT Services",
+   "title": "Software Test Engineer - C, Linux, Python, Board Bring-up",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": 0,
+   "expMax": 3,
+   "skills": [
+    "C",
+    "Linux",
+    "Python",
+    "Board Bring-up"
+   ],
+   "posted": "2026-12-22",
+   "apply": "https://careersat.tech/jobs/tessolve-semiconductor-private-limited-software-test-engineer-c-linux",
+   "source": "https://careersat.tech/jobs/batch/2026",
+   "salary": "Not stated",
+   "note": "Aggregator list page; open the listing for full skills and eligibility, and confirm on the company careers site. Experience range not shown on the list page."
+  },
+  {
+   "id": "ca-roche-de-aidcg",
+   "company": "Roche",
+   "kind": "GCC / Product",
+   "title": "Data Engineer, Submission Data and Content Generation & Reuse (AIDCG), Pharma R&D",
+   "city": "Hyderabad",
+   "mode": "Not stated",
+   "expMin": 0,
+   "expMax": 0,
+   "skills": [
+    "Data Engineering"
+   ],
+   "posted": "2026-12-22",
+   "apply": "https://careersat.tech/jobs/roche-data-engineer-submission-data-and-content-generation-and-reuse-a",
+   "source": "https://careersat.tech/jobs/batch/2026",
+   "salary": "Not stated",
+   "note": "Aggregator list page; open the listing for full skills and eligibility, and confirm on the company careers site. Experience not shown on the list page."
+  },
+  {
+   "id": "ca-ascendion-platform-devops",
+   "company": "Ascendion",
+   "kind": "IT Services",
+   "title": "Platform and DevOps Engineer",
+   "city": "Hyderabad",
+   "mode": "Not stated",
+   "expMin": 0,
+   "expMax": 0,
+   "skills": [
+    "DevOps",
+    "Platform Engineering"
+   ],
+   "posted": "2026-12-23",
+   "apply": "https://careersat.tech/jobs/ascendion-platform-and-devops-engineer",
+   "source": "https://careersat.tech/jobs/batch/2026",
+   "salary": "Not stated",
+   "note": "Aggregator list page; open the listing for full skills and eligibility, and confirm on the company careers site. Experience not shown on the list page."
+  },
+  {
+   "id": "ca-techcarrot-adobe-analytics",
+   "company": "techcarrot",
+   "kind": "IT Services",
+   "title": "Adobe Analytics Developer & Reporting Analyst – Web SDK / Edge Network",
+   "city": "Hyderabad",
+   "mode": "Not stated",
+   "expMin": 0,
+   "expMax": 0,
+   "skills": [
+    "Adobe Analytics",
+    "Web SDK",
+    "Edge Network"
+   ],
+   "posted": "2026-12-21",
+   "apply": "https://careersat.tech/jobs/techcarrot-adobe-analytics-developer-and-reporting-analyst-web-sdk-edg",
+   "source": "https://careersat.tech/jobs/batch/2026",
+   "salary": "Not stated",
+   "note": "Aggregator list page; open the listing for full skills and eligibility, and confirm on the company careers site. Also Chennai/Noida."
+  },
+  {
+   "id": "ca-tekfriday-sql-fresher",
+   "company": "TekFriday Processing Solutions",
+   "kind": "IT Services",
+   "title": "SQL Server Developer (Fresher)",
+   "city": "Hyderabad",
+   "mode": "Not stated",
+   "expMin": 0,
+   "expMax": 1,
+   "skills": [
+    "SQL Server",
+    "SQL"
+   ],
+   "posted": "2026-12-11",
+   "apply": "https://careersat.tech/jobs/tekfriday-processing-solutions-sql-server-developer-fresher",
+   "source": "https://careersat.tech/jobs/batch/2026",
+   "salary": "Not stated",
+   "note": "Aggregator list page; open the listing for full skills and eligibility, and confirm on the company careers site."
+  },
+  {
+   "id": "ca-dbs-assoc-app-dev-ibg",
+   "company": "DBS Technology Services India",
+   "kind": "GCC / Product",
+   "title": "Associate, Application Developer, Institutional Banking Group Technology",
+   "city": "Hyderabad",
+   "mode": "Not stated",
+   "expMin": 0,
+   "expMax": 0,
+   "skills": [
+    "Application Development"
+   ],
+   "posted": "2026-12-01",
+   "apply": "https://careersat.tech/jobs/dbs-technology-services-india-associate-application-developer-institut",
+   "source": "https://careersat.tech/jobs/batch/2026",
+   "salary": "Not stated",
+   "note": "Aggregator list page; open the listing for full skills and eligibility, and confirm on the company careers site. Experience not shown on the list page."
+  },
+  {
+   "id": "ca-fujitsu-assoc-tse",
+   "company": "Fujitsu",
+   "kind": "IT Services",
+   "title": "Associate Technical Services Engineer",
+   "city": "Hyderabad",
+   "mode": "Not stated",
+   "expMin": 0,
+   "expMax": 2,
+   "skills": [
+    "Technical Support"
+   ],
+   "posted": "2026-12-14",
+   "apply": "https://careersat.tech/jobs/fujitsu-associate-technical-services-engineer",
+   "source": "https://careersat.tech/jobs/batch/2026",
+   "salary": "Not stated",
+   "note": "Aggregator list page; open the listing for full skills and eligibility, and confirm on the company careers site."
+  },
+  {
+   "id": "ca-genpact-ta-cloud-5a",
+   "company": "Genpact",
+   "kind": "IT Services",
+   "title": "Tech Associate, Cloud & Infra Services 5A",
+   "city": "Hyderabad",
+   "mode": "Not stated",
+   "expMin": 0,
+   "expMax": 0,
+   "skills": [
+    "Cloud",
+    "Infrastructure"
+   ],
+   "posted": "2026-12-08",
+   "apply": "https://careersat.tech/jobs/genpact-tech-associate-cloud-and-infra-services-5a",
+   "source": "https://careersat.tech/jobs/batch/2026",
+   "salary": "Not stated",
+   "note": "Aggregator list page; open the listing for full skills and eligibility, and confirm on the company careers site."
+  },
+  {
+   "id": "ca-genpact-ta-appsupport-5b",
+   "company": "Genpact",
+   "kind": "IT Services",
+   "title": "Tech Associate, Application Support 5B",
+   "city": "Hyderabad",
+   "mode": "Not stated",
+   "expMin": 0,
+   "expMax": 0,
+   "skills": [
+    "Application Support"
+   ],
+   "posted": "2026-12-08",
+   "apply": "https://careersat.tech/jobs/genpact-tech-associate-application-support-5b",
+   "source": "https://careersat.tech/jobs/batch/2026",
+   "salary": "Not stated",
+   "note": "Aggregator list page; open the listing for full skills and eligibility, and confirm on the company careers site. Also Noida, Jodhpur and one more city."
+  },
+  {
+   "id": "ca-genpact-analyst-sd-5b",
+   "company": "Genpact",
+   "kind": "IT Services",
+   "title": "Analyst - Service Desk 5B",
+   "city": "Hyderabad",
+   "mode": "Not stated",
+   "expMin": 0,
+   "expMax": 0,
+   "skills": [
+    "Service Desk",
+    "IT Support"
+   ],
+   "posted": "2026-12-01",
+   "apply": "https://careersat.tech/jobs/genpact-analyst-service-desk-5b",
+   "source": "https://careersat.tech/jobs/batch/2026",
+   "salary": "Not stated",
+   "note": "Aggregator list page; open the listing for full skills and eligibility, and confirm on the company careers site."
+  },
+  {
+   "id": "ca-paiir-frontend",
+   "company": "Paiir",
+   "kind": "GCC / Product",
+   "title": "Frontend Developer",
+   "city": "Remote India",
+   "mode": "Remote",
+   "expMin": 0,
+   "expMax": 0,
+   "skills": [
+    "Frontend"
+   ],
+   "posted": "2026-12-25",
+   "apply": "https://careersat.tech/jobs/paiir-frontend-developer",
+   "source": "https://careersat.tech/jobs/batch/2026",
+   "salary": "Not stated",
+   "note": "Aggregator list page; open the listing for full skills and eligibility, and confirm on the company careers site. Experience not shown on the list page."
+  },
+  {
+   "id": "ca-canonical-ubuntu-silicon",
+   "company": "Canonical",
+   "kind": "GCC / Product",
+   "title": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and levels)",
+   "city": "Remote India",
+   "mode": "Remote",
+   "expMin": 0,
+   "expMax": 0,
+   "skills": [
+    "Linux",
+    "Ubuntu",
+    "Kernel"
+   ],
+   "posted": "2026-12-24",
+   "apply": "https://careersat.tech/jobs/canonical-linux-software-engineer-ubuntu-for-next-gen-silicon-multiple",
+   "source": "https://careersat.tech/jobs/batch/2026",
+   "salary": "Not stated",
+   "note": "Aggregator list page; open the listing for full skills and eligibility, and confirm on the company careers site. Multiple seniority levels; remote worldwide incl. India."
+  },
+  {
+   "id": "bi-mastercard-vp-de",
+   "company": "Mastercard",
+   "kind": "GCC / Product",
+   "title": "Vice President, Data Engineering",
+   "city": "Hyderabad",
+   "mode": "Hybrid",
+   "expMin": 0,
+   "expMax": 0,
+   "skills": [
+    "Airflow",
+    "Spark",
+    "Kafka",
+    "Flink",
+    "Snowflake",
+    "dbt",
+    "AWS Glue",
+    "BigQuery",
+    "Python",
+    "SQL"
+   ],
+   "posted": "2026-11-27",
+   "apply": "https://builtin.com/job/vice-president-data-engineering/11560454",
+   "source": "https://builtin.com/jobs/as/india/hyderabad?page=2",
+   "salary": "Not stated",
+   "note": "Built In listing (reposted). Expert/leader level; experience years not shown on the list page — check the posting."
   }
  ]
 }
