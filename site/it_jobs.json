@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "scope": "Big IT services + GCCs/product companies · Hyderabad, Visakhapatnam, Remote India · all levels",
  "not_covered": "TCS, Infosys, HCLTech, Cognizant, Capgemini, LTIMindtree, Tech Mahindra and IBM career portals could not be read automatically today, and news only showed their BPO/voice walk-ins (listed in the Govt & Walk-ins tab), not dated tech roles. Search those portals directly for now.",
  "jobs": [
@@ -1347,25 +1347,6 @@
    "note": "2–3 yrs is enough with a Master's."
   },
   {
-   "id": "snow-ai-app-se",
-   "company": "ServiceNow",
-   "kind": "GCC / Product",
-   "title": "Sr Software Engineer – AI Applications (forward deployed)",
-   "city": "Hyderabad",
-   "mode": "On-site",
-   "expMin": 5,
-   "expMax": null,
-   "skills": [
-    "LLM",
-    "Agentic AI",
-    "Conversational AI",
-    "GenAI"
-   ],
-   "posted": "2026-11-15",
-   "apply": "",
-   "source": "https://www.bayt.com/en/india/jobs/sr-software-engineer-75386112/"
-  },
-  {
    "id": "wipro-ai-lead",
    "company": "Wipro",
    "kind": "IT Services",
@@ -2595,27 +2576,6 @@
    "source": "https://jobfound.org/job/cognizant-is-hiring-for-java-full-stack-developer-with-react-hyderabad-telangana-india-india-24-november-2026",
    "salary": "12-22 LPA (aggregator estimate)",
    "note": ""
-  },
-  {
-   "id": "hcltech-frontend-angular",
-   "company": "HCLTech",
-   "kind": "IT Services",
-   "title": "Frontend Developer (Angular)",
-   "city": "Hyderabad",
-   "mode": "Hybrid",
-   "expMin": 3,
-   "expMax": 7,
-   "skills": [
-    "JavaScript",
-    "Angular",
-    "HTML",
-    "CSS"
-   ],
-   "posted": "2026-11-15",
-   "apply": "https://jobfound.org/job/hcltech-is-hiring-for-frontend-developer-hyderabad-telangana-hybrid-india-15-november-2026",
-   "source": "https://jobfound.org/job/hcltech-is-hiring-for-frontend-developer-hyderabad-telangana-hybrid-india-15-november-2026",
-   "salary": "10-15 LPA (aggregator estimate)",
-   "note": "Posted one day before the preferred window."
   },
   {
    "id": "persistent-java-developer-gcp",
@@ -6731,6 +6691,342 @@
    "source": "https://builtin.com/jobs/as/india/hyderabad?page=2",
    "salary": "Not stated",
    "note": "Built In listing (reposted). Expert/leader level; experience years not shown on the list page — check the posting."
+  },
+  {
+   "id": "wd-opentext-assoc-cloud",
+   "company": "OpenText",
+   "kind": "GCC / Product",
+   "title": "Associate Cloud Applications Consultant",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": 0,
+   "expMax": 2,
+   "skills": [
+    "Excel",
+    "Python",
+    "SQL",
+    "Java"
+   ],
+   "posted": "2026-12-25",
+   "apply": "https://jobs.weekday.works/opentext-associate-cloud-applications-consultant-1yqc",
+   "source": "https://jobs.weekday.works/opentext-associate-cloud-applications-consultant-1yqc",
+   "salary": "Not stated",
+   "note": "Aggregator listing; confirm on the company careers site."
+  },
+  {
+   "id": "wd-microsoft-se-ic4",
+   "company": "Microsoft",
+   "kind": "GCC / Product",
+   "title": "Software Engineering IC4",
+   "city": "Hyderabad",
+   "mode": "Remote",
+   "expMin": 4,
+   "expMax": null,
+   "skills": [
+    "C",
+    "C++",
+    "C#",
+    "Java"
+   ],
+   "posted": "2026-12-25",
+   "apply": "https://jobs.weekday.works/microsoft-software-engineering-ic4-i9cz",
+   "source": "https://jobs.weekday.works/microsoft-software-engineering-ic4-i9cz",
+   "salary": "Not stated",
+   "note": "Hyderabad or Bengaluru. Aggregator listing; confirm on careers.microsoft.com."
+  },
+  {
+   "id": "wd-acumatica-qa",
+   "company": "Acumatica",
+   "kind": "GCC / Product",
+   "title": "QA Engineer",
+   "city": "Hyderabad",
+   "mode": "Hybrid",
+   "expMin": 4,
+   "expMax": null,
+   "skills": [
+    "C#",
+    "Java",
+    "REST API",
+    "Selenium"
+   ],
+   "posted": "2026-12-25",
+   "apply": "https://jobs.weekday.works/acumatica-qa-engineer-3gv6",
+   "source": "https://jobs.weekday.works/acumatica-qa-engineer-3gv6",
+   "salary": "Not stated",
+   "note": "Aggregator listing; confirm on the company careers site."
+  },
+  {
+   "id": "wd-coherehealth-sdet",
+   "company": "Cohere Health",
+   "kind": "GCC / Product",
+   "title": "Sr. SDET Engineer",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": 6,
+   "expMax": null,
+   "skills": [
+    "Playwright",
+    "Cypress",
+    "Pytest",
+    "TypeScript"
+   ],
+   "posted": "2026-12-25",
+   "apply": "https://jobs.weekday.works/cohere-health-sr.-sdet-engineer",
+   "source": "https://jobs.weekday.works/cohere-health-sr.-sdet-engineer",
+   "salary": "Not stated",
+   "note": "Aggregator listing; confirm on the company careers site."
+  },
+  {
+   "id": "wd-invoicecloud-sre",
+   "company": "InvoiceCloud",
+   "kind": "GCC / Product",
+   "title": "Senior Product Reliability Engineer",
+   "city": "Hyderabad",
+   "mode": "Hybrid",
+   "expMin": 8,
+   "expMax": null,
+   "skills": [
+    "New Relic",
+    "Azure Monitor",
+    "SQL",
+    "Git"
+   ],
+   "posted": "2026-12-25",
+   "apply": "https://jobs.weekday.works/invoicecloud-senior-product-reliability-engineer",
+   "source": "https://jobs.weekday.works/invoicecloud-senior-product-reliability-engineer",
+   "salary": "Not stated",
+   "note": "Aggregator listing; confirm on the company careers site."
+  },
+  {
+   "id": "wd-mphasis-java-selenium",
+   "company": "Mphasis",
+   "kind": "IT Services",
+   "title": "Java Selenium Automation Engineer",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": 4,
+   "expMax": null,
+   "skills": [
+    "Java",
+    "Selenium",
+    "TestNG",
+    "JUnit"
+   ],
+   "posted": "2026-12-25",
+   "apply": "https://jobs.weekday.works/mphasis-java-selenium-automation-engineer-eh7f",
+   "source": "https://jobs.weekday.works/mphasis-java-selenium-automation-engineer-eh7f",
+   "salary": "Not stated",
+   "note": "Aggregator listing; confirm on the company careers site."
+  },
+  {
+   "id": "wd-honeywell-mobile-auto",
+   "company": "Honeywell",
+   "kind": "GCC / Product",
+   "title": "Mobile Automation Testing II",
+   "city": "Hyderabad",
+   "mode": "Hybrid",
+   "expMin": 5,
+   "expMax": null,
+   "skills": [
+    "Appium",
+    "Java",
+    "JavaScript",
+    "TypeScript"
+   ],
+   "posted": "2026-12-25",
+   "apply": "https://jobs.weekday.works/honeywell-mobile-automation-testing-ii",
+   "source": "https://jobs.weekday.works/honeywell-mobile-automation-testing-ii",
+   "salary": "Not stated",
+   "note": "Aggregator listing; confirm on the company careers site."
+  },
+  {
+   "id": "wd-tr-assoc-lead-se",
+   "company": "Thomson Reuters",
+   "kind": "GCC / Product",
+   "title": "Associate Lead Software Engineer",
+   "city": "Hyderabad",
+   "mode": "Hybrid",
+   "expMin": 6,
+   "expMax": null,
+   "skills": [
+    "Python",
+    "SQL",
+    "Snowflake",
+    "AWS"
+   ],
+   "posted": "2026-12-25",
+   "apply": "https://jobs.weekday.works/thomson-reuters-associate-lead-software-engineer-uk04",
+   "source": "https://jobs.weekday.works/thomson-reuters-associate-lead-software-engineer-uk04",
+   "salary": "Not stated",
+   "note": "Aggregator listing; confirm on the company careers site."
+  },
+  {
+   "id": "wd-village-java-fs",
+   "company": "Village",
+   "kind": "IT Services",
+   "title": "Java Full Stack Developer",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": 2,
+   "expMax": null,
+   "skills": [
+    "Java",
+    "Spring Boot",
+    "Spring Security",
+    "Hibernate/JPA"
+   ],
+   "posted": "2026-12-24",
+   "apply": "https://jobs.weekday.works/village-miles-java-full-stack-developer",
+   "source": "https://jobs.weekday.works/village-miles-java-full-stack-developer",
+   "salary": "₹4–7 LPA (aggregator figure)",
+   "note": "Aggregator listing; confirm on the company careers site."
+  },
+  {
+   "id": "wd-msd-cybersec",
+   "company": "Merck & Co. (MSD)",
+   "kind": "GCC / Product",
+   "title": "Specialist, Cybersecurity Engineering",
+   "city": "Hyderabad",
+   "mode": "Hybrid",
+   "expMin": 5,
+   "expMax": null,
+   "skills": [
+    "Microsoft Sentinel",
+    "Defender XDR",
+    "Google SecOps",
+    "KQL"
+   ],
+   "posted": "2026-12-24",
+   "apply": "https://jobs.weekday.works/msd-specialist%2C-cybersecurity-engineering-81z0",
+   "source": "https://jobs.weekday.works/msd-specialist%2C-cybersecurity-engineering-81z0",
+   "salary": "Not stated",
+   "note": "Aggregator listing; confirm on the company careers site."
+  },
+  {
+   "id": "wd-mcd-devops3",
+   "company": "McDonald's",
+   "kind": "GCC / Product",
+   "title": "DevOps Engineer III",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": 10,
+   "expMax": null,
+   "skills": [
+    "ServiceNow",
+    "Azure DevOps",
+    "GitHub",
+    "Jenkins"
+   ],
+   "posted": "2026-12-24",
+   "apply": "https://jobs.weekday.works/mcdonald's-devops-engineer-iii-o1hs",
+   "source": "https://jobs.weekday.works/mcdonald's-devops-engineer-iii-o1hs",
+   "salary": "Not stated",
+   "note": "Aggregator listing; confirm on the company careers site."
+  },
+  {
+   "id": "wd-mcd-se2",
+   "company": "McDonald's",
+   "kind": "GCC / Product",
+   "title": "Software Engineer II (ServiceNow)",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": 4,
+   "expMax": null,
+   "skills": [
+    "ServiceNow",
+    "Discovery",
+    "Service Mapping",
+    "Event Management"
+   ],
+   "posted": "2026-12-24",
+   "apply": "https://jobs.weekday.works/mcdonald's-software-engineer-ii-cgl6",
+   "source": "https://jobs.weekday.works/mcdonald's-software-engineer-ii-cgl6",
+   "salary": "Not stated",
+   "note": "Aggregator listing; confirm on the company careers site."
+  },
+  {
+   "id": "wd-spglobal-fs-sr",
+   "company": "S&P Global",
+   "kind": "GCC / Product",
+   "title": "Full Stack Senior Software Developer",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": 5,
+   "expMax": null,
+   "skills": [
+    "Java",
+    "Spring Boot",
+    "Microservices",
+    "REST API"
+   ],
+   "posted": "2026-12-24",
+   "apply": "https://jobs.weekday.works/s%26p-global-inc.-full-stack-senior-software-developer",
+   "source": "https://jobs.weekday.works/s%26p-global-inc.-full-stack-senior-software-developer",
+   "salary": "Not stated",
+   "note": "Aggregator listing; confirm on the company careers site."
+  },
+  {
+   "id": "wd-ncrvoyix-sqe3",
+   "company": "NCR Voyix",
+   "kind": "GCC / Product",
+   "title": "Software Quality Engineer III (Playwright)",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": 6,
+   "expMax": null,
+   "skills": [
+    "Selenium",
+    "Playwright",
+    "JavaScript",
+    "TypeScript"
+   ],
+   "posted": "2026-12-24",
+   "apply": "https://jobs.weekday.works/ncr-voyix-software-quality-engineer-iii(playwright)",
+   "source": "https://jobs.weekday.works/ncr-voyix-software-quality-engineer-iii(playwright)",
+   "salary": "Not stated",
+   "note": "Aggregator listing; confirm on the company careers site."
+  },
+  {
+   "id": "wd-statestreet-qa-mgr",
+   "company": "State Street",
+   "kind": "GCC / Product",
+   "title": "QA Automation – Manager",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": 10,
+   "expMax": null,
+   "skills": [
+    "Playwright",
+    "Cypress",
+    "Selenium",
+    "WebdriverIO"
+   ],
+   "posted": "2026-12-24",
+   "apply": "https://jobs.weekday.works/state-street-qa-automation---manager",
+   "source": "https://jobs.weekday.works/state-street-qa-automation---manager",
+   "salary": "Not stated",
+   "note": "Bengaluru or Hyderabad. Aggregator listing; confirm on the company careers site."
+  },
+  {
+   "id": "wd-crowe-ir-sr",
+   "company": "Crowe",
+   "kind": "IT Services",
+   "title": "Incident Response Senior Consultant",
+   "city": "Hyderabad",
+   "mode": "On-site",
+   "expMin": 4,
+   "expMax": null,
+   "skills": [
+    "Microsoft 365",
+    "Entra ID",
+    "Azure",
+    "AWS"
+   ],
+   "posted": "2026-12-24",
+   "apply": "https://jobs.weekday.works/crowe-incident-response-senior-consultant-ls4x",
+   "source": "https://jobs.weekday.works/crowe-incident-response-senior-consultant-ls4x",
+   "salary": "Not stated",
+   "note": "Noida or Hyderabad. Aggregator listing; confirm on the company careers site."
   }
  ]
 }
