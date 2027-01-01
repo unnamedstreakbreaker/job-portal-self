@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "scope": "Big IT services + GCCs/product companies · Hyderabad, Visakhapatnam, Remote India · all levels",
  "not_covered": "TCS, Infosys, HCLTech, Cognizant, Capgemini, LTIMindtree, Tech Mahindra and IBM career portals could not be read automatically today, and news only showed their BPO/voice walk-ins (listed in the Govt & Walk-ins tab), not dated tech roles. Search those portals directly for now.",
  "jobs": [
@@ -285,31 +285,6 @@
    "source": "https://jobfound.org/job/sei-is-hiring-for-software-engineer-hyderabad-hybrid-india-9-december-2026",
    "salary": "₹6–8 LPA (aggregator figure)",
    "note": "Aggregator marks it part-time and lists no skills; confirm on the SEI careers site."
-  },
-  {
-   "id": "bi-jpmc-ivr-12263091",
-   "company": "JPMorganChase",
-   "kind": "GCC / Product",
-   "title": "Software Engineer III – Java AWS, IVR Connect",
-   "city": "Hyderabad",
-   "mode": "Hybrid",
-   "expMin": null,
-   "expMax": null,
-   "skills": [
-    "Java",
-    "AWS",
-    "Amazon Connect",
-    "Amazon Lex",
-    "CI/CD",
-    "DevOps",
-    "Kubernetes",
-    "SQL"
-   ],
-   "posted": "2026-11-16",
-   "apply": "https://builtin.com/job/software-engineer-iii-java-aws-ivr-connect/12263091",
-   "source": "https://builtin.com/job/software-engineer-iii-java-aws-ivr-connect/12263091",
-   "salary": "Not stated",
-   "note": "Listed as mid level; posted date estimated from the job board."
   },
   {
    "id": "ca-genpact-data-engineer-4a-2026-12-10",
@@ -1324,29 +1299,6 @@
    "note": "Any graduate; US shifts, 100% work from office. Listed via a job blog/Naukri — confirm on Infosys BPM careers before applying."
   },
   {
-   "id": "snow-se-nov16",
-   "company": "ServiceNow",
-   "kind": "GCC / Product",
-   "title": "Software Engineer (full-stack, AI-first)",
-   "city": "Hyderabad",
-   "mode": "On-site",
-   "expMin": 3,
-   "expMax": 5,
-   "skills": [
-    "JavaScript",
-    "TypeScript",
-    "Java",
-    "Python",
-    "Test Automation",
-    "AI Tools",
-    "Full Stack"
-   ],
-   "posted": "2026-11-16",
-   "apply": "https://jobs.smartrecruiters.com/ServiceNow/744000161760969-software-engineer",
-   "source": "https://www.choppingblock.ai/jobs/software-engineer-at-servicenow-3328422",
-   "note": "2–3 yrs is enough with a Master's."
-  },
-  {
    "id": "wipro-ai-lead",
    "company": "Wipro",
    "kind": "IT Services",
@@ -2017,31 +1969,6 @@
    "source": "https://careers.capgemini.com/job/Hyderabad-Software-Engineer/1451260733/"
   },
   {
-   "id": "snow-sr-aiml-744000161804448",
-   "company": "ServiceNow",
-   "kind": "GCC / Product",
-   "title": "Senior Software AIML Engineer",
-   "city": "Hyderabad",
-   "mode": "Flexible",
-   "expMin": 5,
-   "expMax": null,
-   "skills": [
-    "Python",
-    "Java",
-    "Go",
-    "TypeScript",
-    "React",
-    "LLMs",
-    "RAG",
-    "Vector search",
-    "Agentic workflows",
-    "Kubernetes"
-   ],
-   "posted": "2026-11-16",
-   "apply": "https://jobs.smartrecruiters.com/ServiceNow/744000161804448-senior-software-aiml-engineer?oga=true",
-   "source": "https://careers.servicenow.com/jobs/744000161804448/senior-software-aiml-engineer/"
-  },
-  {
    "id": "snow-staff-se-jb0076468",
    "company": "ServiceNow",
    "kind": "GCC / Product",
@@ -2243,49 +2170,6 @@
    "apply": "https://www.jobs.global.fujitsu.com/job/AI-&-Automation-Solutions-Developer/14579-en_US",
    "source": "https://jobsnet.in/fujitsu-hiring-early-careers-ai-automation-solutions-developer/",
    "note": "From a job aggregator — confirm on the company's careers page. Multi-city (Pune, Bangalore, Noida, Hyderabad)."
-  },
-  {
-   "id": "salesforce-systems-engineering-associate-hyderabad",
-   "company": "Salesforce",
-   "kind": "GCC / Product",
-   "title": "Systems Engineering Associate (JR368441)",
-   "city": "Hyderabad",
-   "mode": "Hybrid",
-   "expMin": 0,
-   "expMax": 2,
-   "skills": [
-    "Test automation",
-    "Java",
-    "Python",
-    "Linux",
-    "Observability"
-   ],
-   "posted": "2026-11-16",
-   "apply": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Systems-Engineering-Associate_JR368441",
-   "source": "https://jobsnet.in/salesforce-off-campus-drive-systems-engineering-associate-new-grads/",
-   "note": "From a job aggregator — confirm on the company's careers page. Listing says hybrid but location field says Remote."
-  },
-  {
-   "id": "micron-associate-engineer-hyderabad",
-   "company": "Micron Technology",
-   "kind": "GCC / Product",
-   "title": "Associate Engineer (Linux / DevOps infrastructure)",
-   "city": "Hyderabad",
-   "mode": "Not stated",
-   "expMin": 0,
-   "expMax": 2,
-   "skills": [
-    "Linux",
-    "Windows",
-    "Ansible",
-    "Kubernetes/OpenShift",
-    "Jenkins",
-    "AWS/Azure/GCP"
-   ],
-   "posted": "2026-11-16",
-   "apply": "https://careers.micron.com/careers/job/44712324",
-   "source": "https://jobsnet.in/micron-off-campus-drive-hiring-entry-level-associate-engineer/",
-   "note": "From a job aggregator — confirm on the company's careers page. Includes 24/7 on-call rotation."
   },
   {
    "id": "cognizant-genc-2027-visakhapatnam",
@@ -5011,48 +4895,6 @@
    "note": "Listed on Built In; posted date estimated from \"days ago\" — confirm on the company careers page."
   },
   {
-   "id": "bi-12264211",
-   "company": "Wise",
-   "kind": "GCC / Product",
-   "title": "Engineering Lead",
-   "city": "Hyderabad",
-   "mode": "Hybrid",
-   "expMin": null,
-   "expMax": null,
-   "skills": [
-    "Distributed systems",
-    "Event-driven architecture",
-    "Computer vision",
-    "CI/CD"
-   ],
-   "posted": "2026-11-16",
-   "apply": "https://builtin.com/job/engineering-lead/12264211",
-   "source": "https://builtin.com/job/engineering-lead/12264211",
-   "salary": "Not stated",
-   "note": "Listed on Built In; posted date estimated from \"days ago\" — confirm on the company careers page."
-  },
-  {
-   "id": "bi-12264206",
-   "company": "Wise",
-   "kind": "GCC / Product",
-   "title": "Engineering Manager – APAC OKYC",
-   "city": "Hyderabad",
-   "mode": "Hybrid",
-   "expMin": null,
-   "expMax": null,
-   "skills": [
-    "Java 17+",
-    "Spring Boot",
-    "Microservices",
-    "Distributed systems"
-   ],
-   "posted": "2026-11-16",
-   "apply": "https://builtin.com/job/engineering-manager-apac-okyc/12264206",
-   "source": "https://builtin.com/job/engineering-manager-apac-okyc/12264206",
-   "salary": "Not stated",
-   "note": "Listed on Built In; posted date estimated from \"days ago\" — confirm on the company careers page."
-  },
-  {
    "id": "bi-12838223",
    "company": "Teladoc Health",
    "kind": "GCC / Product",
@@ -7027,6 +6869,304 @@
    "source": "https://jobs.weekday.works/crowe-incident-response-senior-consultant-ls4x",
    "salary": "Not stated",
    "note": "Noida or Hyderabad. Aggregator listing; confirm on the company careers site."
+  },
+  {
+   "id": "ca-dpworld-perf-eng-1",
+   "company": "DP World Limited",
+   "kind": "GCC / Product",
+   "title": "Performance Engineer I",
+   "city": "Hyderabad",
+   "mode": "Not stated",
+   "expMin": 1,
+   "expMax": 4,
+   "skills": [
+    "Performance testing"
+   ],
+   "posted": "2026-12-30",
+   "apply": "https://careersat.tech/jobs/dp-world-limited-performance-engineer-i",
+   "source": "https://careersat.tech/jobs/dp-world-limited-performance-engineer-i",
+   "salary": "Not stated",
+   "note": "Aggregator listing; confirm on the company careers site."
+  },
+  {
+   "id": "ca-winfo-oracle-tech-fresh",
+   "company": "Winfo Solutions",
+   "kind": "IT Services",
+   "title": "Associate – Oracle Technical (freshers)",
+   "city": "Hyderabad",
+   "mode": "Not stated",
+   "expMin": 0,
+   "expMax": 1,
+   "skills": [
+    "Oracle"
+   ],
+   "posted": "2026-12-30",
+   "apply": "https://careersat.tech/jobs/winfo-solutions-associate-oracle-technical-freshers",
+   "source": "https://careersat.tech/jobs/winfo-solutions-associate-oracle-technical-freshers",
+   "salary": "Not stated",
+   "note": "Aggregator listing; confirm on the company careers site."
+  },
+  {
+   "id": "ca-ey-gt-devops-contract",
+   "company": "EY",
+   "kind": "GCC / Product",
+   "title": "IDT – GT Technology – DevOps (Contractor)",
+   "city": "Hyderabad",
+   "mode": "Not stated",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "DevOps"
+   ],
+   "posted": "2026-12-30",
+   "apply": "https://careersat.tech/jobs/ey-idt-gt-technology-devops-contractor",
+   "source": "https://careersat.tech/jobs/ey-idt-gt-technology-devops-contractor",
+   "salary": "Not stated",
+   "note": "Contract role. Aggregator listing; confirm on the company careers site."
+  },
+  {
+   "id": "ca-genpact-leader-cyber",
+   "company": "Genpact",
+   "kind": "IT Services",
+   "title": "Leader, Cybersecurity",
+   "city": "Hyderabad",
+   "mode": "Hybrid",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Cybersecurity"
+   ],
+   "posted": "2026-12-30",
+   "apply": "https://careersat.tech/jobs/genpact-leader-cybersecurity",
+   "source": "https://careersat.tech/jobs/genpact-leader-cybersecurity",
+   "salary": "Not stated",
+   "note": "Aggregator listing; confirm on the company careers site."
+  },
+  {
+   "id": "ca-sfdc-data-eng-smts",
+   "company": "Salesforce",
+   "kind": "GCC / Product",
+   "title": "Data Engineering SMTS",
+   "city": "Hyderabad",
+   "mode": "Not stated",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Data engineering"
+   ],
+   "posted": "2026-12-30",
+   "apply": "https://careersat.tech/jobs/salesforce-data-engineering-smts",
+   "source": "https://careersat.tech/jobs/salesforce-data-engineering-smts",
+   "salary": "Not stated",
+   "note": "Bengaluru or Hyderabad. Aggregator listing; confirm on the company careers site."
+  },
+  {
+   "id": "ca-hcl-devops-py-k8s",
+   "company": "HCLTech",
+   "kind": "IT Services",
+   "title": "Developer – DevOps, Python, Kubernetes",
+   "city": "Hyderabad",
+   "mode": "Not stated",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "DevOps",
+    "Python",
+    "Kubernetes"
+   ],
+   "posted": "2026-12-29",
+   "apply": "https://careersat.tech/jobs/hcltech-developer-devops-python-kubernetes",
+   "source": "https://careersat.tech/jobs/hcltech-developer-devops-python-kubernetes",
+   "salary": "Not stated",
+   "note": "Aggregator listing; confirm on the company careers site."
+  },
+  {
+   "id": "ca-yash-sqa-assoc",
+   "company": "YASH Technologies",
+   "kind": "IT Services",
+   "title": "Associate – Process Excellence – Software Quality Assurance (SQA)",
+   "city": "Hyderabad",
+   "mode": "Not stated",
+   "expMin": 1,
+   "expMax": 3,
+   "skills": [
+    "SQA",
+    "Process excellence"
+   ],
+   "posted": "2026-12-29",
+   "apply": "https://careersat.tech/jobs/yash-technologies-associate-process-excellence-software-quality-assura",
+   "source": "https://careersat.tech/jobs/yash-technologies-associate-process-excellence-software-quality-assura",
+   "salary": "Not stated",
+   "note": "Hyderabad, Pune or Indore. Aggregator listing; confirm on the company careers site."
+  },
+  {
+   "id": "ca-deloitte-cyber-threat",
+   "company": "Deloitte",
+   "kind": "GCC / Product",
+   "title": "T&T Cyber D&R I Consultant – Threat Analysis/Assessment",
+   "city": "Hyderabad",
+   "mode": "Not stated",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Threat analysis",
+    "Cybersecurity"
+   ],
+   "posted": "2026-12-29",
+   "apply": "https://careersat.tech/jobs/deloitte-tandt-cyber-dandr-i-consultant-threat-analysis-assessment",
+   "source": "https://careersat.tech/jobs/deloitte-tandt-cyber-dandr-i-consultant-threat-analysis-assessment",
+   "salary": "Not stated",
+   "note": "Aggregator listing; confirm on the company careers site."
+  },
+  {
+   "id": "ca-oracle-fde-2",
+   "company": "Oracle",
+   "kind": "GCC / Product",
+   "title": "Forward Deployed Engineer 2",
+   "city": "Hyderabad",
+   "mode": "Not stated",
+   "expMin": 1,
+   "expMax": 5,
+   "skills": [
+    "Software engineering"
+   ],
+   "posted": "2026-12-28",
+   "apply": "https://careersat.tech/jobs/oracle-forward-deployed-engineer-2",
+   "source": "https://careersat.tech/jobs/oracle-forward-deployed-engineer-2",
+   "salary": "Not stated",
+   "note": "Aggregator listing; confirm on the company careers site."
+  },
+  {
+   "id": "ca-wipro-dev-l2",
+   "company": "Wipro",
+   "kind": "IT Services",
+   "title": "Developer L2",
+   "city": "Hyderabad",
+   "mode": "Not stated",
+   "expMin": 1,
+   "expMax": 3,
+   "skills": [
+    "Software development"
+   ],
+   "posted": "2026-12-28",
+   "apply": "https://careersat.tech/jobs/wipro-developer-l2",
+   "source": "https://careersat.tech/jobs/wipro-developer-l2",
+   "salary": "Not stated",
+   "note": "Hyderabad, Mumbai or Bengaluru. Aggregator listing; confirm on the company careers site."
+  },
+  {
+   "id": "ca-msd-veeva-dev",
+   "company": "Merck & Co. (MSD)",
+   "kind": "GCC / Product",
+   "title": "Associate Specialist, Veeva Developer",
+   "city": "Hyderabad",
+   "mode": "Hybrid",
+   "expMin": 1,
+   "expMax": 6,
+   "skills": [
+    "Veeva"
+   ],
+   "posted": "2026-12-28",
+   "apply": "https://careersat.tech/jobs/msd-associate-specialist-veeva-developer",
+   "source": "https://careersat.tech/jobs/msd-associate-specialist-veeva-developer",
+   "salary": "Not stated",
+   "note": "Aggregator listing; confirm on the company careers site."
+  },
+  {
+   "id": "ca-techcarrot-ionic",
+   "company": "techcarrot",
+   "kind": "IT Services",
+   "title": "Ionic Developer",
+   "city": "Hyderabad",
+   "mode": "Not stated",
+   "expMin": 2,
+   "expMax": 4,
+   "skills": [
+    "Ionic"
+   ],
+   "posted": "2026-12-28",
+   "apply": "https://careersat.tech/jobs/techcarrot-ionic-developer",
+   "source": "https://careersat.tech/jobs/techcarrot-ionic-developer",
+   "salary": "Not stated",
+   "note": "Hyderabad, Chennai or Noida. Aggregator listing; confirm on the company careers site."
+  },
+  {
+   "id": "ca-techdome-app-support",
+   "company": "Techdome",
+   "kind": "IT Services",
+   "title": "Application & Product Support Specialist (US Pacific shift)",
+   "city": "Hyderabad",
+   "mode": "Not stated",
+   "expMin": 2,
+   "expMax": 6,
+   "skills": [
+    "Application support"
+   ],
+   "posted": "2026-12-27",
+   "apply": "https://careersat.tech/jobs/techdome-application-and-product-support-specialist-us-pacific-time-sh",
+   "source": "https://careersat.tech/jobs/techdome-application-and-product-support-specialist-us-pacific-time-sh",
+   "salary": "Not stated",
+   "note": "Aggregator listing; confirm on the company careers site."
+  },
+  {
+   "id": "ca-cloudangles-agentic-ai",
+   "company": "Cloudangles",
+   "kind": "IT Services",
+   "title": "Agentic AI Developer",
+   "city": "Hyderabad",
+   "mode": "Not stated",
+   "expMin": null,
+   "expMax": null,
+   "skills": [
+    "Agentic AI"
+   ],
+   "posted": "2026-12-24",
+   "apply": "https://careersat.tech/jobs/cloudangles-agentic-ai-developer",
+   "source": "https://careersat.tech/jobs/cloudangles-agentic-ai-developer",
+   "salary": "Not stated",
+   "note": "Aggregator listing; confirm on the company careers site."
+  },
+  {
+   "id": "ca-msd-app-packaging",
+   "company": "Merck & Co. (MSD)",
+   "kind": "GCC / Product",
+   "title": "Specialist, Application Packaging & Deployment",
+   "city": "Hyderabad",
+   "mode": "Hybrid",
+   "expMin": 2,
+   "expMax": 4,
+   "skills": [
+    "Application packaging"
+   ],
+   "posted": "2026-12-24",
+   "apply": "https://careersat.tech/jobs/msd-specialist-application-packaging-and-deployment",
+   "source": "https://careersat.tech/jobs/msd-specialist-application-packaging-and-deployment",
+   "salary": "Not stated",
+   "note": "Aggregator listing; confirm on the company careers site."
+  },
+  {
+   "id": "jf-copart-se",
+   "company": "Copart",
+   "kind": "GCC / Product",
+   "title": "Software Engineer",
+   "city": "Hyderabad",
+   "mode": "Not stated",
+   "expMin": 3,
+   "expMax": 5,
+   "skills": [
+    "VB.NET",
+    "ASP.NET WebForms",
+    "SQL Server",
+    "C#",
+    "JavaScript",
+    "jQuery",
+    "Git"
+   ],
+   "posted": "2026-12-31",
+   "apply": "https://jobfound.org/job/copart-is-hiring-for-software-engineer-hyderabad-india-31-december-2026",
+   "source": "https://jobfound.org/job/copart-is-hiring-for-software-engineer-hyderabad-india-31-december-2026",
+   "salary": "₹8–14 LPA (as listed)",
+   "note": "Job-board listing with no official apply link; confirm on Copart careers."
   }
  ]
 }
